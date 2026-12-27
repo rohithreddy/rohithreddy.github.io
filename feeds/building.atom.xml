@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Rohith Reddy - Building</title><link href="https://rohithreddy.github.io/" rel="alternate"/><link href="https://rohithreddy.github.io/feeds/building.atom.xml" rel="self"/><id>https://rohithreddy.github.io/</id><updated>2026-12-27T10:30:00+05:30</updated><subtitle>physicist who builds software</subtitle><entry><title>Claude writes the exam</title><link href="https://rohithreddy.github.io/2026/12/loop-engineering.html" rel="alternate"/><published>2026-12-27T10:30:00+05:30</published><updated>2026-12-27T10:30:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/loop-engineering.html</id><summary type="html">&lt;p&gt;Coding agents are easy to start and hard to trust. My attempt at a loop where the trust comes from the test and never from the agent.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Coding agents have one very human habit. Ask if the work is finished and they say yes.&lt;/p&gt;
+&lt;p&gt;I work with several of them every day, so I started designing a loop where that answer doesn't matter. The
+whole idea fits in one sentence:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Claude writes the exam, cheaper agents sit it, a machine grades it, and Claude reads only the grades.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2&gt;The rules&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;The check comes before the code.&lt;/strong&gt; Every task starts with something that can fail: a test, a command, a
+script. If I can't write the check, I don't understand the task yet, and an agent certainly won't.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The student can't edit the exam.&lt;/strong&gt; The check is restored from a clean copy before grading. Otherwise the
+quickest way to pass a test is to change the test, and agents find quick ways.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;One task, one copy of the code, one agent.&lt;/strong&gt; Each task names the files it may touch. Touch anything else
+and it fails, however good the code is.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;A dull program runs the show.&lt;/strong&gt; Starting agents, waiting, grading and retrying need no intelligence, so no
+model does them. Models get the parts that need judgement: planning, risky reviews and the task that
+everybody failed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Some work never goes to the cheap seats.&lt;/strong&gt; Money, sign-in and database changes get the strongest model and
+a separate review, every time.&lt;/p&gt;
+&lt;h2&gt;Testing the test&lt;/h2&gt;
+&lt;p&gt;My favourite part is the exam for the exam. I made ten small coding tasks and checked each one three ways:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Handed in&lt;/th&gt;
+&lt;th&gt;Must&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Nothing at all&lt;/td&gt;
+&lt;td&gt;fail&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;A correct answer&lt;/td&gt;
+&lt;td&gt;pass&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;A different correct answer&lt;/td&gt;
+&lt;td&gt;pass&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;The first row matters most. A task that passes before anyone has touched it measures nothing, because an
+agent can score full marks by doing nothing. The third row catches the opposite mistake: a test that only
+accepts &lt;em&gt;my&lt;/em&gt; solution. All ten came out fair.&lt;/p&gt;
+&lt;h2&gt;Where it really is&lt;/h2&gt;
+&lt;p&gt;Honesty section. The first version had a control room with boards and lanes and reports, and it never ran a
+single task from start to finish. It looked wonderful.&lt;/p&gt;
+&lt;p&gt;So I threw the design away and started from the smallest thing that could work: one tiny task, real agents,
+one automatic check. Two agents passed it in under half a minute each. A third wasn't logged in.&lt;/p&gt;
+&lt;p&gt;That small ugly test taught me more than the control room did. Next is the plain program in the middle.&lt;/p&gt;
+&lt;p&gt;If you're building something like this, build the grader first. The dashboard can wait. Mine should have.&lt;/p&gt;</content><category term="Building"/></entry><entry><title>The machine that checks the machine</title><link href="https://rohithreddy.github.io/2026/12/checking-ai-images.html" rel="alternate"/><published>2026-12-27T10:00:00+05:30</published><updated>2026-12-27T10:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/checking-ai-images.html</id><summary type="html">&lt;p&gt;AI is great at making a beautiful photo of a ring that isn't your ring. How Unshoot catches that.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Ask an image model for a photo of a ring on a hand and you'll get a lovely photo. Look closer and the ring
+has five stones. Yours has six.&lt;/p&gt;
+&lt;p&gt;For a poster that doesn't matter. For a jeweller it's the whole job, because the customer will receive the
+real ring and count.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://unshoot.xyz"&gt;Unshoot&lt;/a&gt; makes product photos for jewellery sellers from the plain photos they already
+have. So the interesting engineering isn't making the image. It's knowing when to throw one away.&lt;/p&gt;
+&lt;h2&gt;How an image gets through&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;An image model makes the photo from the seller's own pictures of the piece.&lt;/li&gt;
+&lt;li&gt;A &lt;strong&gt;second&lt;/strong&gt; model looks at the result next to the original and scores one thing: is this the same piece?&lt;/li&gt;
+&lt;li&gt;Below 0.8 out of 1, the image is thrown away and made once more.&lt;/li&gt;
+&lt;li&gt;If the second try fails too, the credit goes back. A failed image is never charged.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The rule about refunds changed how I think about the rest. Once a bad image costs me and not the customer,
+"how often is it right?" stops being a quality slogan and becomes a number I have to know.&lt;/p&gt;
+&lt;h2&gt;So I measured it&lt;/h2&gt;
+&lt;p&gt;In November I ran 39 jewellery photos through the real pipeline, with the check and the single retry:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Image model&lt;/th&gt;
+&lt;th&gt;Passed the check&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Gemini 2.5 Flash Image&lt;/td&gt;
+&lt;td&gt;33 of 37 (89.2%)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Nano Banana 2.1&lt;/td&gt;
+&lt;td&gt;37 of 39 (94.9%)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Two images in the first row never ran because the service was busy, so I left them out. I moved the default
+to the second model. It costs more per image, but the pictures are twice as wide and fewer end up in the bin.&lt;/p&gt;
+&lt;h2&gt;What this doesn't prove&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;A model is judging a model.&lt;/strong&gt; The score is not a jeweller with a loupe. It catches missing stones far
+  better than it catches a slightly wrong shade of gold.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Only 8 of the 39 photos were phone photos.&lt;/strong&gt; Real sellers send phone photos, so real life will be harder.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;39 is a small number.&lt;/strong&gt; It was enough to choose between two models. It isn't enough to brag.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;If you build anything on top of an AI model, I'd copy the shape and ignore my numbers: one model makes, a
+different one checks against something real, retries are limited, and failure costs you, not your customer.&lt;/p&gt;</content><category term="Building"/></entry></feed>

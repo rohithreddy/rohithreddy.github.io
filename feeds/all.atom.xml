@@ -1,280 +1,471 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>Rohith's</title><link href="https://rohithreddy.github.io/" rel="alternate"/><link href="https://rohithreddy.github.io/feeds/all.atom.xml" rel="self"/><id>https://rohithreddy.github.io/</id><updated>2026-06-11T01:52:00+05:30</updated><entry><title>thought for day</title><link href="https://rohithreddy.github.io/2026/06/thought-for-day.html" rel="alternate"/><published>2026-06-11T01:52:00+05:30</published><updated>2026-06-11T01:52:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-06-11:/2026/06/thought-for-day.html</id><summary type="html"/><content type="html">&lt;p&gt;He who has led you so far will guide you further --&amp;gt; Rumi &lt;/p&gt;</content><category term="QOD"/></entry><entry><title>Reboot . 10</title><link href="https://rohithreddy.github.io/2026/06/reboot10.html" rel="alternate"/><published>2026-06-07T14:56:00+05:30</published><updated>2026-06-07T14:56:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-06-07:/2026/06/reboot10.html</id><summary type="html"/><content type="html">&lt;p&gt;Another day, another life, another blog post. &lt;/p&gt;
-&lt;p&gt;I am still alive, i am happy to be breating and conscious&lt;/p&gt;</content><category term="06"/></entry><entry><title>Creating a K8S Cluster with microk8s</title><link href="https://rohithreddy.github.io/2023/08/creating-a-k8s-cluster-with-microk8s.html" rel="alternate"/><published>2023-08-14T09:37:00+05:30</published><updated>2023-08-14T09:37:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2023-08-14:/2023/08/creating-a-k8s-cluster-with-microk8s.html</id><summary type="html">&lt;p&gt;How to create a K8s cluster with microk8s&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;strong&gt;Creating a MicroK8s Cluster and Adding a Node&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Cluster Setup:&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;sudo&lt;span class="w"&gt; &lt;/span&gt;apt&lt;span class="w"&gt; &lt;/span&gt;update&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;&amp;amp;&amp;amp;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;sudo&lt;span class="w"&gt; &lt;/span&gt;apt&lt;span class="w"&gt; &lt;/span&gt;install&lt;span class="w"&gt; &lt;/span&gt;nfs-common&lt;span class="w"&gt; &lt;/span&gt;-y
-sudo&lt;span class="w"&gt; &lt;/span&gt;snap&lt;span class="w"&gt; &lt;/span&gt;install&lt;span class="w"&gt; &lt;/span&gt;microk8s&lt;span class="w"&gt; &lt;/span&gt;
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Rohith Reddy</title><link href="https://rohithreddy.github.io/" rel="alternate"/><link href="https://rohithreddy.github.io/feeds/all.atom.xml" rel="self"/><id>https://rohithreddy.github.io/</id><updated>2026-12-27T14:00:00+05:30</updated><subtitle>physicist who builds software</subtitle><entry><title>The gods are the crew</title><link href="https://rohithreddy.github.io/2026/12/lord-of-light.html" rel="alternate"/><published>2026-12-27T14:00:00+05:30</published><updated>2026-12-27T14:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/lord-of-light.html</id><summary type="html">&lt;p&gt;Lord of Light by Roger Zelazny, one of my favourite books of all time: Hinduism, technology, and a rebel who may or may not be the Buddha.&lt;/p&gt;</summary><content type="html">&lt;p&gt;One of my favourite books of all time is &lt;em&gt;Lord of Light&lt;/em&gt; by Roger Zelazny. It came out in 1967, won the Hugo Award
+the next year, and still reads like it's from the future.&lt;/p&gt;
+&lt;p&gt;I'll give away the setting and leave you the story.&lt;/p&gt;
+&lt;p&gt;A ship called the &lt;em&gt;Star of India&lt;/em&gt; leaves a dead Earth and lands on another planet. To survive there, the crew
+change their own minds and bodies until they have real powers. They also learn to move a person into a new body.
+Many lifetimes later the crew live in Heaven, and call themselves Brahma, Yama, Kali and Agni. Everybody else,
+their own descendants included, lives in a world kept at the level of the Middle Ages, and prays to them.&lt;/p&gt;
+&lt;h2&gt;Every idea, and what it runs on&lt;/h2&gt;
+&lt;p&gt;I grew up with these names and these ideas. Zelazny takes each one seriously and then asks how you would build it.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;The idea&lt;/th&gt;
+&lt;th&gt;In the book&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Atman, the self that moves on&lt;/td&gt;
+&lt;td&gt;A mind, sent electronically into a new body&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Rebirth&lt;/td&gt;
+&lt;td&gt;A service, run by people who can refuse you&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Karma&lt;/td&gt;
+&lt;td&gt;A machine reads your mind before you get the next body&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;A bad rebirth&lt;/td&gt;
+&lt;td&gt;Sick, or a dog, and the dog may be a spy&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Prayer&lt;/td&gt;
+&lt;td&gt;You put coins in a machine&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Agni's fire&lt;/td&gt;
+&lt;td&gt;A weapon&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Shiva's chariot&lt;/td&gt;
+&lt;td&gt;A jet&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Demons&lt;/td&gt;
+&lt;td&gt;The ones who lived there first, made of energy&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Uploaded minds, new bodies, a score that decides your next life, aliens made of light, a lost ship, a rebellion
+against Heaven. You could make ten science fiction films from that list. It's one book, and not a long one.&lt;/p&gt;
+&lt;h2&gt;Sam&lt;/h2&gt;
+&lt;p&gt;The rebel is one of the original crew. He has a great many names and prefers the shortest:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;But then, he never claimed not to be a god.&lt;/p&gt;
+&lt;p&gt;— Roger Zelazny, &lt;em&gt;Lord of Light&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Sam thinks everyone should have the technology. In the book this makes him an &lt;em&gt;Accelerationist&lt;/em&gt;, and the last one.
+He can't beat the gods with weapons alone, so he brings back something older and more dangerous. He puts on a
+robe, sits under a tree and teaches Buddhism.&lt;/p&gt;
+&lt;p&gt;He does it as a tactic. Then one of the people listening takes it completely seriously, and gets
+there. A teaching can be true even when the teacher is only using it. I don't know another adventure story
+that does that.&lt;/p&gt;
+&lt;h2&gt;Why it stays with me&lt;/h2&gt;
+&lt;p&gt;Technology, Hinduism and spirituality usually sit on three different shelves. Here they're one thing, and none
+of them is the joke.&lt;/p&gt;
+&lt;p&gt;It also asks a question that's very much alive this year: when a few people hold a technology that looks like
+magic, do they hand it out, or do they start to enjoy the praying?&lt;/p&gt;
+&lt;p&gt;Read it twice. The first chapter happens near the end, so the second time it's a different chapter.&lt;/p&gt;
+&lt;h2&gt;The part that really happened&lt;/h2&gt;
+&lt;p&gt;In 1979 somebody set out to film it. There was a script, there were drawings by Jack Kirby, who co-created half
+the Marvel heroes you know, and there was to be a theme park in Colorado. It fell apart before the end of the year.&lt;/p&gt;
+&lt;p&gt;Then the CIA picked it up. Six American diplomats were hiding in Tehran, and the agency needed a reason for a film
+crew to be there. It took the abandoned project, gave it a new name and sent in a man to scout locations. In January
+1980 all six walked onto a plane.&lt;/p&gt;
+&lt;p&gt;The new name was &lt;em&gt;Argo&lt;/em&gt;. So a book about people pretending to be gods helped save six people pretending to be a
+film crew. I think Sam would have approved.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;More on the escape: &lt;a href="https://en.wikipedia.org/wiki/Canadian_Caper"&gt;the Canadian Caper&lt;/a&gt;. More on the film that
+never was: &lt;a href="https://kirbymuseum.org/blog/2022/03/14/in-memoriam-of-barry-ira-geller/"&gt;Barry Geller, who tried to make it&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;</content><category term="Being"/></entry><entry><title>Something from nothing, more than once</title><link href="https://rohithreddy.github.io/2026/12/something-from-nothing.html" rel="alternate"/><published>2026-12-27T12:30:00+05:30</published><updated>2026-12-27T12:30:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/something-from-nothing.html</id><summary type="html">&lt;p&gt;Touch the dark and a universe begins. Some of them get stars. Some of the physics is solid, and some of it nobody knows.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Below is nothing. Touch it.&lt;/p&gt;
+&lt;div class="sketch" id="from-nothing" data-height="460"&gt;&lt;/div&gt;
+
+&lt;p&gt;Every circle is a universe. It begins as a point and grows at the speed of light. The dark between them grows
+even faster, so two that start far enough apart never meet. If you touch near the middle you'll end up inside
+one.&lt;/p&gt;
+&lt;p&gt;Some fill with stars. Some fly apart before anything can form. Some fall back in on themselves, and the dark
+closes over the place where they were.&lt;/p&gt;
+&lt;h2&gt;How do you get something from nothing?&lt;/h2&gt;
+&lt;p&gt;Quantum physics has a word for getting somewhere you don't have the energy to reach: &lt;em&gt;tunnelling&lt;/em&gt;. It's an
+everyday thing. The Sun shines because of it.&lt;/p&gt;
+&lt;p&gt;In 1982 the physicist Alexander Vilenkin asked what happens if the thing doing the tunnelling is a whole
+universe. In his equations a tiny closed universe can appear with nothing before it. No space for it to
+appear in, and no time for it to have been waiting in.&lt;/p&gt;
+&lt;p&gt;It costs less than you'd think. In a closed universe the energy in matter and the energy in gravity cancel, and
+the total comes to zero. You can have everything as long as it adds up to nothing.&lt;/p&gt;
+&lt;h2&gt;And then again&lt;/h2&gt;
+&lt;p&gt;A very early universe may have grown unbelievably fast for a tiny moment, which is called inflation. In many
+versions of that idea it never stops everywhere at once. It ends in one patch, which becomes a universe, while
+the rest keeps growing and starts more. That's what you're playing with above.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nobody knows whether this happened.&lt;/strong&gt; The other universes would be out of reach for good, and an idea that
+can't be tested makes physicists uneasy, for good reasons. Inflation itself has decent evidence. The bubbles
+are an extrapolation, and the ones that collapse are my own liberty.&lt;/p&gt;
+&lt;h2&gt;What we can see&lt;/h2&gt;
+&lt;p&gt;One part has been photographed. The oldest light in our sky is almost perfectly even, with ripples of about one
+part in a hundred thousand. The leading explanation is that they began as quantum jitter, stretched to the size
+of the sky.&lt;/p&gt;
+&lt;p&gt;Gravity did the rest. Drag &lt;strong&gt;Age&lt;/strong&gt; and watch it happen:&lt;/p&gt;
+&lt;div class="sketch" id="cosmic-web" data-height="460"&gt;&lt;/div&gt;
+
+&lt;p&gt;Places with a touch more pulled in more. After billions of years you get a web, with galaxies strung along the
+threads and mostly emptiness between. Our galaxy sits on one of those threads.&lt;/p&gt;
+&lt;p&gt;So the honest version of the story goes: a small shiver in almost nothing, and then a very long time, and then
+someone reading this and wondering about it.&lt;/p&gt;
+&lt;p&gt;Physics is good at the shiver and at the long time. It says much less about the &lt;em&gt;wondering&lt;/em&gt;. That's the part I
+keep coming back to.&lt;/p&gt;
+&lt;script src="https://rohithreddy.github.io/sketches/common.js"&gt;&lt;/script&gt;
+&lt;script src="https://rohithreddy.github.io/sketches/from-nothing.js"&gt;&lt;/script&gt;
+&lt;script src="https://rohithreddy.github.io/sketches/cosmic-web.js"&gt;&lt;/script&gt;</content><category term="Being"/></entry><entry><title>The universe rolls dice</title><link href="https://rohithreddy.github.io/2026/12/the-universe-rolls-dice.html" rel="alternate"/><published>2026-12-27T12:00:00+05:30</published><updated>2026-12-27T12:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/the-universe-rolls-dice.html</id><summary type="html">&lt;p&gt;A real quantum simulation you can poke. Send particles through two slits, one at a time, and watch a pattern that no single particle knows about.&lt;/p&gt;</summary><content type="html">&lt;p&gt;This is a wave of possibility heading for a wall with two gaps in it. It isn't a cartoon. Your browser is
+solving Schrödinger's equation right now, and the colours show the phase of the wave.&lt;/p&gt;
+&lt;div class="sketch" id="two-slits" data-height="420"&gt;&lt;/div&gt;
+
+&lt;p&gt;Press &lt;strong&gt;Send one&lt;/strong&gt; a few times. Each particle lands as a single dot, in a place nobody could have predicted.
+It looks like noise.&lt;/p&gt;
+&lt;p&gt;Now press &lt;strong&gt;Send 500&lt;/strong&gt;. Stripes.&lt;/p&gt;
+&lt;h2&gt;The strange part&lt;/h2&gt;
+&lt;p&gt;Every particle travels alone. None of them can bump into the others or know where the last one landed. The
+stripes still build up, dot by dot, as if each one had taken account of &lt;em&gt;both&lt;/em&gt; gaps.&lt;/p&gt;
+&lt;p&gt;Now close one slit and try again. The stripes vanish and you get one soft hump. Opening a second way through
+makes some places &lt;strong&gt;harder&lt;/strong&gt; to reach. No little ball behaves like that. Waves do.&lt;/p&gt;
+&lt;p&gt;So which is it, a wave or a dot? The best answer we have:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;While nobody and nothing records it, it moves like a wave.&lt;/li&gt;
+&lt;li&gt;When it's recorded, it's one dot, in one place.&lt;/li&gt;
+&lt;li&gt;The wave tells you the odds of each place. It doesn't tell you which one you'll get.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;That last line isn't a gap in our instruments, as far as anyone can tell. Most physicists think the dice are real. A few
+think there's something underneath that we can't see, and no experiment has settled it.&lt;/p&gt;
+&lt;h2&gt;About "looking"&lt;/h2&gt;
+&lt;p&gt;You'll often hear that a conscious person has to look. The physics doesn't ask for that. A detector in an
+empty room does the same job, and so does a stray molecule of air. "Measured" means that the world kept a
+record.&lt;/p&gt;
+&lt;p&gt;I find that stranger than the mystical version. The world is keeping notes on itself all the time.&lt;/p&gt;
+&lt;h2&gt;This has been done&lt;/h2&gt;
+&lt;p&gt;In 1989 a team at Hitachi led by Akira Tonomura did the equivalent with single electrons and filmed the dots piling up into
+stripes. In 2019 a group in Vienna showed the same wave behaviour with molecules of about 2,000 atoms.&lt;/p&gt;
+&lt;p&gt;Nobody has found the size where it stops.&lt;/p&gt;
+&lt;script src="https://rohithreddy.github.io/sketches/common.js"&gt;&lt;/script&gt;
+&lt;script src="https://rohithreddy.github.io/sketches/two-slits.js"&gt;&lt;/script&gt;</content><category term="Playing"/></entry><entry><title>One keyboard, three desktops</title><link href="https://rohithreddy.github.io/2026/12/one-keyboard-three-desktops.html" rel="alternate"/><published>2026-12-27T11:30:00+05:30</published><updated>2026-12-27T11:30:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/one-keyboard-three-desktops.html</id><summary type="html">&lt;p&gt;From Gentoo and Xmonad in 2018 to Hyprland and niri in 2026. The software keeps changing. My fingers refuse to.&lt;/p&gt;</summary><content type="html">&lt;p&gt;I have changed operating systems, desktops and window managers for eight years. The keyboard shortcuts have
+survived all of it.&lt;/p&gt;
+&lt;p&gt;It started with &lt;a href="https://xmonad.org/"&gt;Xmonad&lt;/a&gt;, a window manager that arranges windows for you so they never
+overlap. After a week your hands know it. After a year you can't use a normal computer without feeling that
+somebody has moved the furniture.&lt;/p&gt;
+&lt;h2&gt;Gentoo, until I ran out of patience&lt;/h2&gt;
+&lt;p&gt;I ran Gentoo as my main system for more than two years. You compile everything yourself and control all of it.
+You also wait for all of it, and I was spending my evenings tuning defaults that other systems get right on
+the first day.&lt;/p&gt;
+&lt;p&gt;In March 2020 I moved to &lt;a href="https://ubuntu-mate.org/"&gt;Ubuntu MATE&lt;/a&gt;. MATE is an old-fashioned desktop that gets
+along well with a separate window manager, so I kept Xmonad and gained a system that installs things in
+seconds.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Xmonad running inside the MATE desktop, 2020" src="https://rohithreddy.github.io/images/mate-xmonad.png"&gt;&lt;/p&gt;
+&lt;p&gt;Two things from those years still help people:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The file manager can't open other disks.&lt;/strong&gt; Outside a full desktop, nothing is there to ask for your
+  password. Install a polkit agent, such as &lt;code&gt;polkit-gnome&lt;/code&gt;, and start it when you log in.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The brightness keys do nothing.&lt;/strong&gt; &lt;code&gt;brightnessctl set 50%&lt;/code&gt; works anywhere, so bind that to the keys.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;2026: three desktops at once&lt;/h2&gt;
+&lt;p&gt;Linux is moving to a new display system, Wayland, and Xmonad belongs to the old one. The sensible thing was to
+pick a replacement. I now have three:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Desktop&lt;/th&gt;
+&lt;th&gt;Kind&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Xmonad on GNOME Flashback&lt;/td&gt;
+&lt;td&gt;the old faithful&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Hyprland&lt;/td&gt;
+&lt;td&gt;Wayland, with smooth animation&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;niri&lt;/td&gt;
+&lt;td&gt;Wayland, windows on an endless sideways strip&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;All three answer to the same keys. &lt;code&gt;Mod+1&lt;/code&gt; to &lt;code&gt;Mod+9&lt;/code&gt; go where they always went, and &lt;code&gt;Mod+Space&lt;/code&gt; changes the
+layout. On Hyprland that key walks through ten layouts. Three of them, Grid, Accordion and Circle, didn't
+exist there, so I wrote them, because Xmonad had them and my hands kept asking.&lt;/p&gt;
+&lt;h2&gt;Collected bruises&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Little app icons in the workspace bar&lt;/strong&gt; pushed it to about 70% of a processor and made typing lag. I now
+  have numbers. Numbers are fine.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Apps took a minute to open&lt;/strong&gt; on Hyprland. They were waiting politely for a GNOME service that was never
+  going to answer. Setting it to &lt;code&gt;none&lt;/code&gt; fixed it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The login screen and the desktop fought over the graphics card&lt;/strong&gt; and the desktop lost. The fix is a script
+  that waits.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Is any of this productive? A little. Mostly it's a small garden that I'm allowed to dig up whenever I like.&lt;/p&gt;</content><category term="Playing"/></entry><entry><title>My AI has my phone number</title><link href="https://rohithreddy.github.io/2026/12/ai-that-calls-me.html" rel="alternate"/><published>2026-12-27T11:00:00+05:30</published><updated>2026-12-27T11:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/ai-that-calls-me.html</id><summary type="html">&lt;p&gt;I wanted to walk away from my desk while the agents worked. So now they ring me, and my watch buzzes.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Coding agents work for an hour and then stop to ask something like "Postgres or SQLite?" If you're at the
+desk, fine. If you've gone for a walk, everything waits for you to come back and say one word.&lt;/p&gt;
+&lt;p&gt;So one December night I taught them to call me.&lt;/p&gt;
+&lt;h2&gt;Version one: the laptop pretends to be a phone&lt;/h2&gt;
+&lt;p&gt;A smartwatch that takes calls is, to Bluetooth, just a small headset. The phone's side of that conversation
+is a list of old modem-style commands, the kind that start with &lt;code&gt;AT&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;So my laptop pretended to be the phone. It rang the watch with a caller name, read the question aloud, played
+a beep and recorded the answer. The speech was turned into text on the laptop itself. Say "two" and the agent
+gets option two. Reject the call and it means "not now".&lt;/p&gt;
+&lt;p&gt;It worked within about ten metres. That's not much of a walk.&lt;/p&gt;
+&lt;h2&gt;Version two: an actual call&lt;/h2&gt;
+&lt;p&gt;The next version lives on a small server and calls me over the internet. My phone rings, and the watch rings
+because it's paired with the phone. Nothing about the watch is special any more, which is how you know the
+design got better.&lt;/p&gt;
+&lt;p&gt;Most questions arrive as a message with buttons, because a phone call is a rude way to ask about a database.
+The call is for when I've gone quiet: more than three questions waiting and no sign of me for thirty minutes.
+It then walks me through them one at a time.&lt;/p&gt;
+&lt;h2&gt;Things I didn't plan for&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;It hung on.&lt;/strong&gt; I put the phone down and it rang me straight back. The program had one more sentence to say,
+  and saying it meant dialling again.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It believed anything.&lt;/strong&gt; It once heard "No, I mean Monday" and filed that as my decision. Now an unclear
+  answer isn't an answer, and it asks again.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It speaks Telugu.&lt;/strong&gt; People were talking in Tamil near me during a test. It marked that as unclear and asked
+  again, in Telugu. I said &lt;em&gt;aa okati&lt;/em&gt;, "that one", and it picked the first option. Correctly.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The third one made me laugh out loud, alone, on the phone with my own computer.&lt;/p&gt;
+&lt;p&gt;The rule I'd keep from all this: &lt;strong&gt;a machine that can interrupt you needs manners before it needs
+features.&lt;/strong&gt; Buttons first, a call only when it matters, and when you hang up it stays hung up.&lt;/p&gt;</content><category term="Playing"/></entry><entry><title>Claude writes the exam</title><link href="https://rohithreddy.github.io/2026/12/loop-engineering.html" rel="alternate"/><published>2026-12-27T10:30:00+05:30</published><updated>2026-12-27T10:30:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/loop-engineering.html</id><summary type="html">&lt;p&gt;Coding agents are easy to start and hard to trust. My attempt at a loop where the trust comes from the test and never from the agent.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Coding agents have one very human habit. Ask if the work is finished and they say yes.&lt;/p&gt;
+&lt;p&gt;I work with several of them every day, so I started designing a loop where that answer doesn't matter. The
+whole idea fits in one sentence:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Claude writes the exam, cheaper agents sit it, a machine grades it, and Claude reads only the grades.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2&gt;The rules&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;The check comes before the code.&lt;/strong&gt; Every task starts with something that can fail: a test, a command, a
+script. If I can't write the check, I don't understand the task yet, and an agent certainly won't.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The student can't edit the exam.&lt;/strong&gt; The check is restored from a clean copy before grading. Otherwise the
+quickest way to pass a test is to change the test, and agents find quick ways.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;One task, one copy of the code, one agent.&lt;/strong&gt; Each task names the files it may touch. Touch anything else
+and it fails, however good the code is.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;A dull program runs the show.&lt;/strong&gt; Starting agents, waiting, grading and retrying need no intelligence, so no
+model does them. Models get the parts that need judgement: planning, risky reviews and the task that
+everybody failed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Some work never goes to the cheap seats.&lt;/strong&gt; Money, sign-in and database changes get the strongest model and
+a separate review, every time.&lt;/p&gt;
+&lt;h2&gt;Testing the test&lt;/h2&gt;
+&lt;p&gt;My favourite part is the exam for the exam. I made ten small coding tasks and checked each one three ways:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Handed in&lt;/th&gt;
+&lt;th&gt;Must&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Nothing at all&lt;/td&gt;
+&lt;td&gt;fail&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;A correct answer&lt;/td&gt;
+&lt;td&gt;pass&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;A different correct answer&lt;/td&gt;
+&lt;td&gt;pass&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;The first row matters most. A task that passes before anyone has touched it measures nothing, because an
+agent can score full marks by doing nothing. The third row catches the opposite mistake: a test that only
+accepts &lt;em&gt;my&lt;/em&gt; solution. All ten came out fair.&lt;/p&gt;
+&lt;h2&gt;Where it really is&lt;/h2&gt;
+&lt;p&gt;Honesty section. The first version had a control room with boards and lanes and reports, and it never ran a
+single task from start to finish. It looked wonderful.&lt;/p&gt;
+&lt;p&gt;So I threw the design away and started from the smallest thing that could work: one tiny task, real agents,
+one automatic check. Two agents passed it in under half a minute each. A third wasn't logged in.&lt;/p&gt;
+&lt;p&gt;That small ugly test taught me more than the control room did. Next is the plain program in the middle.&lt;/p&gt;
+&lt;p&gt;If you're building something like this, build the grader first. The dashboard can wait. Mine should have.&lt;/p&gt;</content><category term="Building"/></entry><entry><title>The machine that checks the machine</title><link href="https://rohithreddy.github.io/2026/12/checking-ai-images.html" rel="alternate"/><published>2026-12-27T10:00:00+05:30</published><updated>2026-12-27T10:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/checking-ai-images.html</id><summary type="html">&lt;p&gt;AI is great at making a beautiful photo of a ring that isn't your ring. How Unshoot catches that.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Ask an image model for a photo of a ring on a hand and you'll get a lovely photo. Look closer and the ring
+has five stones. Yours has six.&lt;/p&gt;
+&lt;p&gt;For a poster that doesn't matter. For a jeweller it's the whole job, because the customer will receive the
+real ring and count.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://unshoot.xyz"&gt;Unshoot&lt;/a&gt; makes product photos for jewellery sellers from the plain photos they already
+have. So the interesting engineering isn't making the image. It's knowing when to throw one away.&lt;/p&gt;
+&lt;h2&gt;How an image gets through&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;An image model makes the photo from the seller's own pictures of the piece.&lt;/li&gt;
+&lt;li&gt;A &lt;strong&gt;second&lt;/strong&gt; model looks at the result next to the original and scores one thing: is this the same piece?&lt;/li&gt;
+&lt;li&gt;Below 0.8 out of 1, the image is thrown away and made once more.&lt;/li&gt;
+&lt;li&gt;If the second try fails too, the credit goes back. A failed image is never charged.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The rule about refunds changed how I think about the rest. Once a bad image costs me and not the customer,
+"how often is it right?" stops being a quality slogan and becomes a number I have to know.&lt;/p&gt;
+&lt;h2&gt;So I measured it&lt;/h2&gt;
+&lt;p&gt;In November I ran 39 jewellery photos through the real pipeline, with the check and the single retry:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Image model&lt;/th&gt;
+&lt;th&gt;Passed the check&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Gemini 2.5 Flash Image&lt;/td&gt;
+&lt;td&gt;33 of 37 (89.2%)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Nano Banana 2.1&lt;/td&gt;
+&lt;td&gt;37 of 39 (94.9%)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Two images in the first row never ran because the service was busy, so I left them out. I moved the default
+to the second model. It costs more per image, but the pictures are twice as wide and fewer end up in the bin.&lt;/p&gt;
+&lt;h2&gt;What this doesn't prove&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;A model is judging a model.&lt;/strong&gt; The score is not a jeweller with a loupe. It catches missing stones far
+  better than it catches a slightly wrong shade of gold.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Only 8 of the 39 photos were phone photos.&lt;/strong&gt; Real sellers send phone photos, so real life will be harder.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;39 is a small number.&lt;/strong&gt; It was enough to choose between two models. It isn't enough to brag.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;If you build anything on top of an AI model, I'd copy the shape and ignore my numbers: one model makes, a
+different one checks against something real, retries are limited, and failure costs you, not your customer.&lt;/p&gt;</content><category term="Building"/></entry><entry><title>Reboot . 10</title><link href="https://rohithreddy.github.io/2026/06/reboot10.html" rel="alternate"/><published>2026-06-07T14:56:00+05:30</published><updated>2026-06-07T14:56:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-06-07:/2026/06/reboot10.html</id><summary type="html">&lt;p&gt;Still alive, and happy about it.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Another day, another life, another blog post.&lt;/p&gt;
+&lt;p&gt;I am still alive, I am happy to be breathing and conscious.&lt;/p&gt;</content><category term="Being"/></entry><entry><title>A small Kubernetes cluster with MicroK8s</title><link href="https://rohithreddy.github.io/2023/08/creating-a-k8s-cluster-with-microk8s.html" rel="alternate"/><published>2023-08-14T09:37:00+05:30</published><updated>2026-12-27T12:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2023-08-14:/2023/08/creating-a-k8s-cluster-with-microk8s.html</id><summary type="html">&lt;p&gt;From a bare Ubuntu machine to a cluster with a second node, in about ten commands.&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="https://microk8s.io/docs/clustering"&gt;MicroK8s&lt;/a&gt; is the least painful way I know to get a real Kubernetes
+cluster on machines you own.&lt;/p&gt;
+&lt;h2&gt;The first machine&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;sudo&lt;span class="w"&gt; &lt;/span&gt;snap&lt;span class="w"&gt; &lt;/span&gt;install&lt;span class="w"&gt; &lt;/span&gt;microk8s&lt;span class="w"&gt; &lt;/span&gt;--classic
 sudo&lt;span class="w"&gt; &lt;/span&gt;usermod&lt;span class="w"&gt; &lt;/span&gt;-a&lt;span class="w"&gt; &lt;/span&gt;-G&lt;span class="w"&gt; &lt;/span&gt;microk8s&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;$USER&lt;/span&gt;
-sudo&lt;span class="w"&gt; &lt;/span&gt;su&lt;span class="w"&gt; &lt;/span&gt;-&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;$USER&lt;/span&gt;
-microk8s.status&lt;span class="w"&gt; &lt;/span&gt;--wait-ready
-microk8s.disable&lt;span class="w"&gt; &lt;/span&gt;ha-cluster
+newgrp&lt;span class="w"&gt; &lt;/span&gt;microk8s
+microk8s&lt;span class="w"&gt; &lt;/span&gt;status&lt;span class="w"&gt; &lt;/span&gt;--wait-ready
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;ul&gt;
-&lt;li&gt;Configure MicroK8s:&lt;/li&gt;
-&lt;/ul&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;sudo&lt;span class="w"&gt; &lt;/span&gt;mkdir&lt;span class="w"&gt; &lt;/span&gt;-p&lt;span class="w"&gt; &lt;/span&gt;/var/snap/microk8s/current/args
-sudo&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;echo&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;--allow-privileged=true&amp;quot;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&amp;gt;&amp;gt;&lt;span class="w"&gt; &lt;/span&gt;/var/snap/microk8s/current/args/kube-apiserver
-microk8s.status&lt;span class="w"&gt; &lt;/span&gt;--wait-ready
-microk8s.enable&lt;span class="w"&gt; &lt;/span&gt;dns&lt;span class="w"&gt; &lt;/span&gt;storage&lt;span class="w"&gt; &lt;/span&gt;ingress
-microk8s.status&lt;span class="w"&gt; &lt;/span&gt;--wait-ready
+&lt;p&gt;Turn on the parts almost everyone needs: names, storage and web traffic.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;microk8s&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;enable&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;dns&lt;span class="w"&gt; &lt;/span&gt;hostpath-storage&lt;span class="w"&gt; &lt;/span&gt;ingress
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;ul&gt;
-&lt;li&gt;Restart MicroK8s:&lt;/li&gt;
-&lt;/ul&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;microk8s.stop
-microk8s.start
-microk8s.status&lt;span class="w"&gt; &lt;/span&gt;--wait-ready
+&lt;p&gt;Let your normal &lt;code&gt;kubectl&lt;/code&gt; talk to it. This replaces your current config file, so copy that first if you
+have other clusters in it.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;mkdir&lt;span class="w"&gt; &lt;/span&gt;-p&lt;span class="w"&gt; &lt;/span&gt;~/.kube
+microk8s&lt;span class="w"&gt; &lt;/span&gt;config&lt;span class="w"&gt; &lt;/span&gt;&amp;gt;&lt;span class="w"&gt; &lt;/span&gt;~/.kube/config
+kubectl&lt;span class="w"&gt; &lt;/span&gt;get&lt;span class="w"&gt; &lt;/span&gt;nodes
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;ul&gt;
-&lt;li&gt;Export kubeconfig:&lt;/li&gt;
-&lt;/ul&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;microk8s.config&lt;span class="w"&gt; &lt;/span&gt;&amp;gt;&lt;span class="w"&gt; &lt;/span&gt;~/.kube/config
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-
-&lt;p&gt;&lt;strong&gt;Adding a Node:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Install MicroK8s on new machine.&lt;/li&gt;
-&lt;li&gt;Generate join command on main node:&lt;/li&gt;
-&lt;/ul&gt;
+&lt;h2&gt;Add a second machine&lt;/h2&gt;
+&lt;p&gt;Install MicroK8s on it the same way. Then, on the &lt;strong&gt;first&lt;/strong&gt; machine:&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;microk8s&lt;span class="w"&gt; &lt;/span&gt;add-node
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
+&lt;p&gt;It prints a join command with a one-time token. Run that on the second machine. Add &lt;code&gt;--worker&lt;/code&gt; if it
+should only run your apps and not help manage the cluster:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;microk8s&lt;span class="w"&gt; &lt;/span&gt;join&lt;span class="w"&gt; &lt;/span&gt;&amp;lt;first-machine-ip&amp;gt;:25000/&amp;lt;token&amp;gt;/&amp;lt;hash&amp;gt;&lt;span class="w"&gt; &lt;/span&gt;--worker
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+
+&lt;p&gt;&lt;code&gt;kubectl get nodes&lt;/code&gt; should now show two.&lt;/p&gt;
+&lt;h2&gt;Worth knowing&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Execute join command on new node:&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;hostpath-storage&lt;/code&gt; keeps data on &lt;strong&gt;one machine's disk&lt;/strong&gt;. Fine for learning, wrong for anything you'd
+  miss. &lt;a href="https://microk8s.io/docs/addon-hostpath-storage"&gt;The docs say so too&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;With three full nodes MicroK8s becomes highly available on its own.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;microk8s&lt;span class="w"&gt; &lt;/span&gt;join&lt;span class="w"&gt; &lt;/span&gt;&amp;lt;main_node_ip&amp;gt;:25000/&amp;lt;token&amp;gt;/&amp;lt;hash&amp;gt;&lt;span class="w"&gt; &lt;/span&gt;--worker
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-
-&lt;p&gt;&lt;strong&gt;Enhance Convenience:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;First written in August 2023. Updated in December 2026 with the current add-on names and without some
+manual flag editing that a basic cluster doesn't need.&lt;/em&gt;&lt;/p&gt;</content><category term="Notes"/></entry><entry><title>Hola world, again</title><link href="https://rohithreddy.github.io/2023/05/hola-world-again.html" rel="alternate"/><published>2023-05-01T00:14:00+05:30</published><updated>2023-05-01T00:14:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2023-05-01:/2023/05/hola-world-again.html</id><summary type="html">&lt;p&gt;A note to my future self, from the spring everyone met GPT-4.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Has been a while since I last wrote; I had embarked on many a journey along the way. The world has been
+taken over by ChatGPT, GPT-4, Midjourney and Hugging Face. AI has gone mainstream, we are starting to use
+it for every possible use case, and a new economy is being created right now. The early movers have a
+clear advantage, as usual. So jump in, create something, play around, have fun building.&lt;/p&gt;
+&lt;p&gt;PS: this is a note from my past self :D&lt;/p&gt;</content><category term="Notes"/></entry><entry><title>Hyperapp, a whole front-end framework in one small file</title><link href="https://rohithreddy.github.io/2020/07/html-tech-discovery.html" rel="alternate"/><published>2020-07-13T00:00:00+05:30</published><updated>2026-12-27T12:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-07-13:/2020/07/html-tech-discovery.html</id><summary type="html">&lt;p&gt;State, view and actions with almost nothing in between. Still a good way to see what bigger frameworks do.&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="https://hyperapp.dev/"&gt;Hyperapp&lt;/a&gt; is a tiny JavaScript framework for web apps. You describe three
+things and it does the rest:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Enable MicroK8s dashboard addon.&lt;/li&gt;
-&lt;li&gt;Configure &lt;code&gt;kubectl&lt;/code&gt;:&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;state&lt;/strong&gt;: one plain object&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;view&lt;/strong&gt;: a function that turns the state into a page&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;actions&lt;/strong&gt;: functions that take the old state and return a new one&lt;/li&gt;
 &lt;/ul&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;microk8s&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;enable&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;dashboard
-microk8s&lt;span class="w"&gt; &lt;/span&gt;config&lt;span class="w"&gt; &lt;/span&gt;&amp;gt;&lt;span class="w"&gt; &lt;/span&gt;~/.kube/config
+&lt;p&gt;A counter is the whole idea in one screen:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="p"&gt;&amp;lt;&lt;/span&gt;&lt;span class="nt"&gt;script&lt;/span&gt; &lt;span class="na"&gt;type&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;module&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="k"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;h&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;text&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;app&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;}&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kr"&gt;from&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;https://unpkg.com/hyperapp&amp;quot;&lt;/span&gt;
+
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="kd"&gt;const&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;add&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;state&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;=&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;({&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;...&lt;/span&gt;&lt;span class="nx"&gt;state&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;count&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;state&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;count&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;+&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mf"&gt;1&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;})&lt;/span&gt;
+
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="nx"&gt;app&lt;/span&gt;&lt;span class="p"&gt;({&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nx"&gt;init&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;count&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mf"&gt;0&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;},&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nx"&gt;view&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;state&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;=&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;      &lt;/span&gt;&lt;span class="nx"&gt;h&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;main&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{},&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;[&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nx"&gt;h&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;h1&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{},&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;text&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;state&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;count&lt;/span&gt;&lt;span class="p"&gt;)),&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nx"&gt;h&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;button&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;onclick&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;add&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;},&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;text&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;Add one&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)),&lt;/span&gt;
+&lt;span class="w"&gt;      &lt;/span&gt;&lt;span class="p"&gt;]),&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nx"&gt;node&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;document&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;getElementById&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;app&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="p"&gt;})&lt;/span&gt;
+&lt;span class="p"&gt;&amp;lt;/&lt;/span&gt;&lt;span class="nt"&gt;script&lt;/span&gt;&lt;span class="p"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="p"&gt;&amp;lt;&lt;/span&gt;&lt;span class="nt"&gt;main&lt;/span&gt; &lt;span class="na"&gt;id&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;app&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;&amp;gt;&amp;lt;/&lt;/span&gt;&lt;span class="nt"&gt;main&lt;/span&gt;&lt;span class="p"&gt;&amp;gt;&lt;/span&gt;
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;p&gt;By following these steps, you'll swiftly create a MicroK8s cluster, add a new node, and optimize your setup for efficient management.&lt;/p&gt;</content><category term="k8"/><category term="k8s"/><category term="microk8"/></entry><entry><title>Hola World Again</title><link href="https://rohithreddy.github.io/2023/05/hola-world-again.html" rel="alternate"/><published>2023-05-01T00:14:00+05:30</published><updated>2023-05-01T00:14:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2023-05-01:/2023/05/hola-world-again.html</id><summary type="html">&lt;p&gt;Changes ||| Flux&lt;/p&gt;</summary><content type="html">&lt;p&gt;Has been a while since I last wrote, had embarked on many a journeys along the way. The world has been taken over by ChatGPT-4 / Midjourney / Hugging Face, AI / ML has maken much mainstream attention. We are starting to use them for every possible use case and there is a new economy being create right now, and the early movers have a clear advantage as usual so jump in, create something, playaround, have fun building.  &lt;/p&gt;
-&lt;p&gt;PS: this is a note from my past self :D&lt;/p&gt;</content><category term="words"/><category term="just_words"/></entry><entry><title>Mate + Xmonad | Ideal Setup</title><link href="https://rohithreddy.github.io/2021/05/mate-xmonad-ideal-setup.html" rel="alternate"/><published>2021-05-04T00:14:00+05:30</published><updated>2021-05-04T00:14:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2021-05-04:/2021/05/mate-xmonad-ideal-setup.html</id><summary type="html">&lt;p&gt;How to set up Xmonad with Mate&lt;/p&gt;</summary><content type="html">&lt;p&gt;Xmonad is one of the best Tiling window manager out there. Integrating it with Mate Desktop Environment is a wonderful combination&lt;/p&gt;
-&lt;p&gt;Install any distro with Mate DE, install xmonad and xmonad-contrib packages from the package manager &lt;/p&gt;
-&lt;p&gt;Create xmonad.hs configuration file in ~/.xmonad folder &lt;/p&gt;
-&lt;p&gt;use minimal configuration or use my configration from https://github.com/rohithreddy/xmonadconfig&lt;/p&gt;
-&lt;p&gt;clone and copy this files to ~/.xmonad folder&lt;/p&gt;
-&lt;p&gt;compile the configuration &lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;$&lt;span class="w"&gt; &lt;/span&gt;xmonad&lt;span class="w"&gt; &lt;/span&gt;--recompile
+&lt;p&gt;I'd build a product with React or Next.js today. I'd still show Hyperapp to someone who wants to
+understand what those are doing underneath, because you can
+&lt;a href="https://github.com/jorgebucaran/hyperapp"&gt;read all of its source&lt;/a&gt; in one sitting.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;First written in July 2020 as two lines and a link. Expanded in December 2026.&lt;/em&gt;&lt;/p&gt;</content><category term="Notes"/></entry><entry><title>It's time to build</title><link href="https://rohithreddy.github.io/2020/04/Is%20it%20Time.html" rel="alternate"/><published>2020-04-25T03:19:00+05:30</published><updated>2026-12-27T12:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-04-25:/2020/04/Is it Time.html</id><summary type="html">&lt;p&gt;One question from the first lockdown spring that still works: what are you building?&lt;/p&gt;</summary><content type="html">&lt;p&gt;In April 2020, a few weeks into the pandemic, Marc Andreessen published an essay called
+&lt;a href="https://a16z.com/its-time-to-build/"&gt;It's Time to Build&lt;/a&gt;. His argument: the shortages everyone was
+living through came from a habit of not building things, more than from a lack of money or knowledge.&lt;/p&gt;
+&lt;p&gt;I used to have a whole paragraph of it pasted here. The part worth keeping is one question to ask
+everybody, starting with yourself:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;What are you building?&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;It has a second half that people forget. Teaching someone else to build counts. So does taking care of
+the people who are building.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Tidied in December 2026. The original post was mostly a copy and paste; the link above is better.&lt;/em&gt;&lt;/p&gt;</content><category term="Notes"/></entry><entry><title>Can TensorFlow see your GPU?</title><link href="https://rohithreddy.github.io/2019/11/Tips.html" rel="alternate"/><published>2019-11-19T11:11:00+05:30</published><updated>2026-12-27T12:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2019-11-19:/2019/11/Tips.html</id><summary type="html">&lt;p&gt;Two lines to run before you spend a day wondering why training is slow.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Before blaming the model, check what it is running on:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;tensorflow&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;as&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;tf&lt;/span&gt;
+
+&lt;span class="nb"&gt;print&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;tf&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;config&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;list_physical_devices&lt;/span&gt;&lt;span class="p"&gt;())&lt;/span&gt;
+&lt;span class="nb"&gt;print&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;tf&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;config&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;list_physical_devices&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;GPU&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;))&lt;/span&gt;
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;p&gt;Create a new entry in Mate's Startup Applications with &lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;xmonad&lt;span class="w"&gt; &lt;/span&gt;--replace
+&lt;p&gt;If the second line prints an empty list, everything is running on the processor. The usual suspects are a
+driver that doesn't match, or a TensorFlow build without GPU support. The
+&lt;a href="https://www.tensorflow.org/guide/gpu"&gt;GPU guide&lt;/a&gt; covers both.&lt;/p&gt;
+&lt;p&gt;In PyTorch the same question is &lt;code&gt;torch.cuda.is_available()&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;The 2019 version of this note used &lt;code&gt;device_lib.list_local_devices()&lt;/code&gt;, an internal function. The calls
+above are the official ones.&lt;/em&gt;&lt;/p&gt;</content><category term="Notes"/></entry><entry><title>When AppArmor stops Minikube from starting</title><link href="https://rohithreddy.github.io/2019/11/K8s.html" rel="alternate"/><published>2019-11-13T11:11:00+05:30</published><updated>2026-12-27T12:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2019-11-13:/2019/11/K8s.html</id><summary type="html">&lt;p&gt;A permission error from dnsmasq that has nothing to do with permissions you can see.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Minikube with the &lt;code&gt;kvm2&lt;/code&gt; driver refused to start on my Gentoo machine and left this behind:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;dnsmasq: cannot run lease-init script /usr/libexec/libvirt_leaseshelper: Permission denied
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;p&gt;Log out and log back into Mate&lt;/p&gt;</content><category term="xmonad, linux"/><category term="linux"/><category term="xmonad"/></entry><entry><title>Hyper App</title><link href="https://rohithreddy.github.io/2020/07/html-tech-discovery.html" rel="alternate"/><published>2020-07-13T00:00:00+05:30</published><updated>2020-07-13T00:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-07-13:/2020/07/html-tech-discovery.html</id><summary type="html">&lt;p&gt;A new Framework for the Front-end Web&lt;/p&gt;</summary><content type="html">&lt;p&gt;purely functional, declarative web apps in javascript&lt;/p&gt;
-&lt;p&gt;https://hyperapp.dev/&lt;/p&gt;</content><category term="TechDiscovery"/><category term="TechDiscovery"/><category term="Web"/><category term="HTML"/></entry><entry><title>Parallel Command</title><link href="https://rohithreddy.github.io/2020/07/parallel-unix-cmd.html" rel="alternate"/><published>2020-07-10T00:00:00+05:30</published><updated>2020-07-10T00:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-07-10:/2020/07/parallel-unix-cmd.html</id><summary type="html">&lt;p&gt;Parallel command for executing things in Parallel&lt;/p&gt;</summary><content type="html">&lt;p&gt;Run echo command parallel with 6 instances with parameters from a file names list&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;parallel&lt;span class="w"&gt; &lt;/span&gt;-j&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="m"&gt;6&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;--line-buffer&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;echo&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&amp;lt;&lt;span class="w"&gt; &lt;/span&gt;list
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="Tips"/><category term="Tips"/><category term="Unix"/><category term="Linux"/><category term="oneliners"/></entry><entry><title>Collection of Words / Sayings</title><link href="https://rohithreddy.github.io/2020/07/words-sayings.html" rel="alternate"/><published>2020-07-03T00:14:00+05:30</published><updated>2020-07-03T00:14:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-07-03:/2020/07/words-sayings.html</id><summary type="html">&lt;p&gt;Some Lines worth remembering&lt;/p&gt;</summary><content type="html">&lt;p&gt;Think fast and talk slow. Listen, analyze, evaluate, prepare a fallback strategy, then act. -Brain Collins&lt;/p&gt;
-&lt;p&gt;Buy the best tools. You’ll only cry once. -Jim Cook&lt;/p&gt;
-&lt;p&gt;“The key is not the will to win… everybody has that. It is the will to prepare to win that is important” — Bobby Knight&lt;/p&gt;</content><category term="QOD"/><category term="QOD"/></entry><entry><title>QOD 08 May</title><link href="https://rohithreddy.github.io/2020/05/mindset.html" rel="alternate"/><published>2020-05-08T00:14:00+05:30</published><updated>2020-05-08T00:14:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-05-08:/2020/05/mindset.html</id><summary type="html">&lt;p&gt;Mindset&lt;/p&gt;</summary><content type="html">&lt;p&gt;Victims recite problems, leaders provide solutions --&amp;gt; Robin Sharma (probably)&lt;/p&gt;</content><category term="QOD"/><category term="QOD"/></entry><entry><title>QOD 30 April</title><link href="https://rohithreddy.github.io/2020/04/life.html" rel="alternate"/><published>2020-04-30T00:07:00+05:30</published><updated>2020-04-30T00:07:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-04-30:/2020/04/life.html</id><summary type="html">&lt;p&gt;Is life an illusion&lt;/p&gt;</summary><content type="html">&lt;p&gt;"Life has no meaning the moment you lose the illusion of being eternal." - Jean Paul Sartre&lt;/p&gt;
-&lt;p&gt;“Reality is merely an illusion, albeit a very persistent one.” – Albert Einstein&lt;/p&gt;
-&lt;p&gt;Absurdity ---&amp;gt; Revolt, Freedom, and Passion&lt;/p&gt;</content><category term="QOD"/><category term="QOD"/></entry><entry><title>It's Time to BUILD</title><link href="https://rohithreddy.github.io/2020/04/Is%20it%20Time.html" rel="alternate"/><published>2020-04-25T03:19:00+05:30</published><updated>2020-04-25T03:19:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-04-25:/2020/04/Is it Time.html</id><summary type="html">&lt;p&gt;what are you building?&lt;/p&gt;</summary><content type="html">&lt;p&gt;Every step of the way, to everyone around us, we should be asking the question, what are you building? What are you building directly, or helping other people to build, or teaching other people to build, or taking care of people who are building? If the work you’re doing isn’t either leading to something being built or taking care of people directly, we’ve failed you, and we need to get you into a position, an occupation, a career where you can contribute to building. There are always outstanding people in even the most broken systems — we need to get all the talent we can on the biggest problems we have, and on building the answers to those problems.&lt;/p&gt;
-&lt;p&gt;Copy pasted from &lt;/p&gt;
-&lt;p&gt;https://a16z.com/2020/04/18/its-time-to-build/&lt;/p&gt;</content><category term="strategy"/><category term="build"/><category term="future"/></entry><entry><title>QOD April 19 2020</title><link href="https://rohithreddy.github.io/2020/04/qod19042020.html" rel="alternate"/><published>2020-04-19T18:29:00+05:30</published><updated>2020-04-19T18:29:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-04-19:/2020/04/qod19042020.html</id><summary type="html">&lt;p&gt;Another day another quote&lt;/p&gt;</summary><content type="html">&lt;p&gt;Whenever you find yourself on the side of the majority, it is time to pause and reflect — Mark Twain&lt;/p&gt;</content><category term="QOD"/><category term="QOD"/></entry><entry><title>Quote for the Day April 14 2020</title><link href="https://rohithreddy.github.io/2020/04/another%20Day.html" rel="alternate"/><published>2020-04-14T23:38:00+05:30</published><updated>2020-04-14T23:38:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-04-14:/2020/04/another Day.html</id><summary type="html">&lt;p&gt;Another day another quote&lt;/p&gt;</summary><content type="html">&lt;p&gt;“I hated every minute of training, but I said, ‘Don’t quit. Suffer now and live the rest of your life as a champion.'” ~ Muhammad Ali&lt;/p&gt;
-&lt;p&gt;“I wish it need not have happened in my time," said Frodo. "So do I," said Gandalf, "and so do all who live to see such times. But that is not for them to decide. All we have to decide is what to do with the time that is given us.” - J.R.R. Tolkien&lt;/p&gt;
-&lt;p&gt;"You don't have to be great to start, but you have to start to be great" Zig Ziglar&lt;/p&gt;</content><category term="QOD"/><category term="BrainFood"/><category term="QOD"/></entry><entry><title>Quote for the Day</title><link href="https://rohithreddy.github.io/2020/04/Food%20for%20the%20Brain.html" rel="alternate"/><published>2020-04-10T14:15:00+05:30</published><updated>2020-04-10T14:15:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-04-10:/2020/04/Food for the Brain.html</id><summary type="html">&lt;p&gt;Some Quotes that I have found inspirational or made me think&lt;/p&gt;</summary><content type="html">&lt;p&gt;“The way a person does one thing is the way they do everything” -- Old Zen Saying&lt;/p&gt;
-&lt;p&gt;“Success is peace of mind, which is a direct result of self-satisfaction in knowing you did your best to become the best you are capable of becoming.” – John Wooden&lt;/p&gt;
-&lt;p&gt;“Success is liking yourself, liking what you do, and liking how you do it.” – Maya Angelou&lt;/p&gt;
-&lt;p&gt;“To solve any problem, here are three questions to ask yourself: What could I do? What could I read? Who could I ask?” — Jim Rohn&lt;/p&gt;
-&lt;p&gt;“You have to know what sparks that light in you so that you, in your own way, can illuminate the world.” — Oprah Winfrey&lt;/p&gt;
-&lt;p&gt;You have to look deeply at every obstacle — it’s teaching you something or its asking you to pivot ---&amp;gt; Nikita Bharadia&lt;/p&gt;
-&lt;p&gt;source : &lt;a href="https://medium.com/live-your-life-on-purpose/if-you-have-failed-even-after-giving-your-100-then-you-need-to-do-this-5609013ab4e0"&gt;Nikita Bharadia's post on Medium&lt;/a&gt;  reminded me of somethings I needed to let go &lt;/p&gt;
-&lt;p&gt;“The intuitive mind is a sacred gift and the rational mind is a faithful servant. We have created a society that honors the servant and has forgotten the gift.” — Albert Einstein&lt;/p&gt;
-&lt;p&gt;There are three solutions to every problem: accept it, change it or leave it. If you can't accept it, change it. If you can't chnage it, leave it  --&amp;gt; Unknown&lt;/p&gt;
-&lt;p&gt;“The impediment to action advances action. What stands in the way becomes the way.” Marcus Aurelius&lt;/p&gt;
-&lt;p&gt;“Choose not to be harmed — and you won’t feel harmed.
-Don’t feel harmed — and you haven’t been.” Marcus Aurelius&lt;/p&gt;
-&lt;p&gt;“Life is one big tug of war between mediocrity and trying to find your best self.” David Goggins.&lt;/p&gt;
-&lt;p&gt;“Nothing can bring you peace but yourself.” Ralph Waldo Emerson.&lt;/p&gt;
-&lt;p&gt;“What would you do if you weren’t afraid?” Spencer Johnson.&lt;/p&gt;
-&lt;p&gt;“Let us prepare our minds as if we’d come to the very end of life. Let us postpone nothing.” Seneca.&lt;/p&gt;
-&lt;p&gt;source : https://medium.com/swlh/how-to-thrive-after-being-laid-off-e755a21229b&lt;/p&gt;
-&lt;p&gt;“Never interrupt an enemy making a mistake” - Napoleon&lt;/p&gt;
-&lt;p&gt;“A long dispute means that both parties are wrong” - Voltaire&lt;/p&gt;
-&lt;p&gt;“We hardly find any persons of good sense save those who agree with us.” - François de La Rochefoucauld&lt;/p&gt;
-&lt;p&gt;“No man steps in the same river twice" - Heraclitus&lt;/p&gt;
-&lt;p&gt;“We must all either wear out or rust out, every one of us. My choice is to wear out.” — Theodore Roosevelt&lt;/p&gt;
-&lt;p&gt;“It’s not what happens to you, but how you react to it that matters.” — Epictetus&lt;/p&gt;
-&lt;p&gt;“The best revenge is not to be like that.” — Marcus Aurelius&lt;/p&gt;
-&lt;p&gt;What happens to us is an objective reality,  how we respond is a subjective choice.&lt;/p&gt;
-&lt;p&gt;“The best revenge is not to be like that.” — Marcus Aurelius&lt;/p&gt;
-&lt;p&gt;“There is good in everything, if only we look for it.” — Laura Ingalls Wilder&lt;/p&gt;
-&lt;p&gt;“If you see fraud and do not say fraud, you are a fraud.” — Nicholas Nassim Taleb&lt;/p&gt;
-&lt;p&gt;“Every man I meet is my master in some point, and in that I learn of him.” — Ralph Waldo Emerson&lt;/p&gt;
-&lt;p&gt;“Waste no more time arguing what a good man should be. Be one.” — Marcus Aurelius&lt;/p&gt;
-&lt;p&gt;“You are only entitled to the action, never to its fruits.” — Bhagavad Gita&lt;/p&gt;
-&lt;p&gt;“You are only entitled to the action, never to its fruits.” — Bhagavad Gita&lt;/p&gt;
-&lt;p&gt;“Self-sufficiency is the greatest of all wealth.” — Epicurus&lt;/p&gt;
-&lt;p&gt;“Tell me to what you pay attention and I will tell you who you are.” — Jose Ortega y Gasset&lt;/p&gt;
-&lt;p&gt;“Better to trip with the feet than with the tongue.” — Zeno &lt;/p&gt;
-&lt;p&gt;“Space I can recover. Time, never.” — Napoleon Bonaparte&lt;/p&gt;
-&lt;p&gt;“You never know who’s swimming naked until the tide goes out.” — Warren Buffett&lt;/p&gt;
-&lt;p&gt;“Search others for their virtues, thyself for thy vices.” — Benjamin Franklin&lt;/p&gt;
-&lt;p&gt;Be tolerant with others and strict with yourself - Marcus Aurelius&lt;/p&gt;
-&lt;p&gt;“The world was not big enough for Alexander the Great, but a coffin was.” — Juvenal&lt;/p&gt;
-&lt;p&gt;“To improve is to change, so to be perfect is to have changed often.” — Winston Churchill&lt;/p&gt;
-&lt;p&gt;“Time and patience are the strongest warriors.” — Leo Tolstoy&lt;/p&gt;
-&lt;p&gt;“No one saves us but ourselves / No one can and no one may.” — Buddha&lt;/p&gt;
-&lt;p&gt;source for above material https://medium.com/thrive-global/21-quotes-that-if-applied-change-boys-into-men-3e124aff36f8&lt;/p&gt;
-&lt;p&gt;read up on this really good article written by Benjamin Hardy &lt;a href="https://medium.com/thrive-global/how-to-take-ownership-and-change-your-brain-identity-and-future-252ffab07523"&gt; https://medium.com/thrive-global/how-to-take-ownership-and-change-your-brain-identity-and-future-252ffab07523&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;“Those who make the worst use of their time are the first to complain of its brevity.” ― Jean de La Bruyère, Les Caractères&lt;/p&gt;
-&lt;p&gt;“Selfishness is not living as one wishes to live, it is asking others to live as one wishes to live.” — Oscar Wilde&lt;/p&gt;
-&lt;p&gt;“A man who dares to waste one hour of time has not discovered the value of life.” ― Charles Darwin, The Life &amp;amp; Letters of Charles Darwin&lt;/p&gt;</content><category term="QOD"/><category term="BrainFood"/><category term="QOD"/></entry><entry><title>Git Notes</title><link href="https://rohithreddy.github.io/2020/04/Git%20notes.html" rel="alternate"/><published>2020-04-03T18:00:00+05:30</published><updated>2020-04-03T18:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-04-03:/2020/04/Git notes.html</id><summary type="html">&lt;p&gt;just so I remember&lt;/p&gt;</summary><content type="html">&lt;h3&gt;show fetch and push url details for origin&lt;/h3&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;$&lt;span class="w"&gt; &lt;/span&gt;git&lt;span class="w"&gt; &lt;/span&gt;remote&lt;span class="w"&gt; &lt;/span&gt;show&lt;span class="w"&gt; &lt;/span&gt;origin
+&lt;p&gt;The file's permissions were fine. The one saying no was AppArmor, which had a security profile for
+&lt;code&gt;dnsmasq&lt;/code&gt; that didn't allow it to run that helper.&lt;/p&gt;
+&lt;p&gt;See which profiles are active:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;sudo&lt;span class="w"&gt; &lt;/span&gt;aa-status
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;h3&gt;Set remote url to a different address&lt;/h3&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;$&lt;span class="w"&gt; &lt;/span&gt;git&lt;span class="w"&gt; &lt;/span&gt;remote&lt;span class="w"&gt; &lt;/span&gt;set-url&lt;span class="w"&gt; &lt;/span&gt;origin&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;{&lt;/span&gt;new_url&lt;span class="o"&gt;}&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="Notes"/><category term="notes"/><category term="git"/><category term="tips"/></entry><entry><title>Zathura PDF Reader</title><link href="https://rohithreddy.github.io/2020/04/Zathura.html" rel="alternate"/><published>2020-04-01T18:00:00+05:30</published><updated>2020-04-01T18:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-04-01:/2020/04/Zathura.html</id><summary type="html">&lt;p&gt;Zathura, a simple functional pdf viewer&lt;/p&gt;</summary><content type="html">&lt;p&gt;Zathura is a simple, functional PDF viewer thats highly customizable, below are some common shortcuts / tips &lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="nv"&gt;a&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;page&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;fit&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;
-&lt;span class="nv"&gt;s&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;fit&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;width&lt;/span&gt;
-&lt;span class="nv"&gt;r&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;rotate&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;pages&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;
-&lt;span class="nv"&gt;d&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;side&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="nv"&gt;by&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="nv"&gt;side&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;mode&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;
-&lt;span class="nv"&gt;Ctrl&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="nv"&gt;r&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;Invert&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;Colors&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;
-&lt;span class="nv"&gt;Tab&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;show&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;index&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;
-&lt;span class="nv"&gt;f&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;follow&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nv"&gt;links&lt;/span&gt;
+&lt;p&gt;Put the dnsmasq profile in complain mode. It then logs what it would have blocked and lets it through:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;sudo&lt;span class="w"&gt; &lt;/span&gt;aa-complain&lt;span class="w"&gt; &lt;/span&gt;/usr/sbin/dnsmasq
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;p&gt;along with above most of the vi's key bindings for movement / scrolling work, look at the &lt;a href="https://man.cx/zathura(1)"&gt;Zathura man page&lt;/a&gt; for more keybindings&lt;/p&gt;
-&lt;p&gt;References &lt;/p&gt;
-&lt;p&gt;&lt;a href="https://wiki.archlinux.org/index.php/zathura"&gt;Zathura Arch wiki page&lt;/a&gt;
-&lt;br/&gt;
-&lt;a href="https://pwmt.org/projects/zathura/documentation/"&gt;Documentation&lt;/a&gt;&lt;/p&gt;</content><category term="Notes"/><category term="notes"/><category term="zathura"/><category term="pdf"/><category term="tips"/></entry><entry><title>How to generate a new of pdf without password in Linux</title><link href="https://rohithreddy.github.io/2020/03/remove%20password%20on%20pdf%20documents%20for%20easier%20sharing.html" rel="alternate"/><published>2020-03-11T00:00:00+05:30</published><updated>2020-03-11T00:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-03-11:/2020/03/remove password on pdf documents for easier sharing.html</id><summary type="html">&lt;p&gt;How to remove password from pdf&lt;/p&gt;</summary><content type="html">&lt;p&gt;You might have wanted to remove a password from a password protected pdf. I use this ocassinally and am making a note here so that i need not search everytime.&lt;/p&gt;
-&lt;p&gt;pdftk a pdf toolkit is used for this purpose. It is available in variety of distributions of Linux, search and install with package manager , on ubuntu the install command is &lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;$&lt;span class="w"&gt; &lt;/span&gt;sudo&lt;span class="w"&gt; &lt;/span&gt;apt-get&lt;span class="w"&gt; &lt;/span&gt;install&lt;span class="w"&gt; &lt;/span&gt;pdftk
+&lt;p&gt;Then start clean:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;minikube&lt;span class="w"&gt; &lt;/span&gt;delete
+minikube&lt;span class="w"&gt; &lt;/span&gt;start&lt;span class="w"&gt; &lt;/span&gt;--driver&lt;span class="o"&gt;=&lt;/span&gt;kvm2
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;p&gt;Once pdf tk is installed this command can be used to remove password is &lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;$&lt;span class="w"&gt; &lt;/span&gt;pdftk&lt;span class="w"&gt; &lt;/span&gt;/path/to/input_file.pdf&lt;span class="w"&gt; &lt;/span&gt;input_pw&lt;span class="w"&gt; &lt;/span&gt;document_password&lt;span class="w"&gt; &lt;/span&gt;output&lt;span class="w"&gt; &lt;/span&gt;output_file.pdf
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="how-to"/><category term="howto"/><category term="oneliners"/><category term="linux"/><category term="pdf"/></entry><entry><title>Migrated from Gentoo to Ubuntu Mate</title><link href="https://rohithreddy.github.io/2020/03/migrated-from-gentoo-to-ubuntu-mate.html" rel="alternate"/><published>2020-03-01T00:00:00+05:30</published><updated>2020-03-01T00:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2020-03-01:/2020/03/migrated-from-gentoo-to-ubuntu-mate.html</id><summary type="html">&lt;p&gt;Switching Distros&lt;/p&gt;</summary><content type="html">&lt;p&gt;I have been using gentoo as my primary os for more than 2 years, recently switched to Ubuntu Mate. 
-Few things that made me do the switch is the lack of common packages in the gentoo ecosystem, long compilation times. &lt;/p&gt;
-&lt;p&gt;I like the control and amount of customization that can be done with portage, but then I was spending way too much time on the default configurations which are decent in a distro like Ubuntu. &lt;/p&gt;
-&lt;p&gt;Decided to go with &lt;a href="https://ubuntu-mate.org/"&gt;Ubuntu Mate&lt;/a&gt;. Mate Desktop Environment is a fork of gnome 2 and plays pretty well with window managers like xmonad, i3 or other tiling window managers. &lt;/p&gt;
-&lt;p&gt;I have modified my xmonad configuration to work with mate-panel, I have installed xmonad-log-applet and was able to pipe useful info into it, heres a link to my &lt;a href="https://github.com/rohithreddy/xmonadconfig/blob/master/xmonad_with_mate_panel_and_xmonad_log_applet.hs"&gt;xmonad config&lt;/a&gt; .&lt;/p&gt;
-&lt;p&gt;&lt;img alt="mate-panel" src="https://rohithreddy.github.io/images/mate-xmonad.png" width="100%"&gt;&lt;/p&gt;</content><category term="linux, xmonad"/><category term="distro"/><category term="linux"/><category term="flavours"/><category term="xmonad"/></entry><entry><title>TensorFlow get avaialable resources</title><link href="https://rohithreddy.github.io/2019/11/Tips.html" rel="alternate"/><published>2019-11-19T11:11:00+05:30</published><updated>2019-11-19T11:11:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2019-11-19:/2019/11/Tips.html</id><summary type="html">&lt;p&gt;Find info about available resources of localsystem when using tensorflow&lt;/p&gt;</summary><content type="html">&lt;p&gt;Get information about resources available from tensorflow with following code, this needs to be executed with python&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="kn"&gt;from&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;tensorflow.python.client&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="n"&gt;device_lib&lt;/span&gt;
-&lt;span class="n"&gt;device_lib&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;list_local_devices&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
+&lt;p&gt;Two notes from 2026:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Complain mode takes the protection away from that program. If the machine matters, add a rule for the
+  helper to the profile and switch it back with &lt;code&gt;aa-enforce&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;On most Linux machines the &lt;a href="https://minikube.sigs.k8s.io/docs/drivers/docker/"&gt;Docker driver&lt;/a&gt; avoids
+  this whole problem, because there is no virtual machine network to set up.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The lesson that outlived the bug: when Linux says "permission denied" and &lt;code&gt;ls -l&lt;/code&gt; disagrees, ask AppArmor
+or SELinux.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;First written in November 2019, updated in December 2026.&lt;/em&gt;&lt;/p&gt;</content><category term="Notes"/></entry><entry><title>Mermaid: diagrams you write as text</title><link href="https://rohithreddy.github.io/2018/11/markdown-for-flowcharts-and-diagrams.html" rel="alternate"/><published>2018-11-04T00:00:00+05:30</published><updated>2026-12-27T12:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2018-11-04:/2018/11/markdown-for-flowcharts-and-diagrams.html</id><summary type="html">&lt;p&gt;Flowcharts that live next to the code, show up in diffs and never need Visio.&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="https://mermaid.js.org/"&gt;Mermaid&lt;/a&gt; turns a few lines of text into a diagram. I noted it down in 2018 as a
+way to avoid heavy drawing tools when explaining code. Since then
+&lt;a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams"&gt;GitHub learned to draw it&lt;/a&gt;
+right inside a README or an issue, which settles it for me.&lt;/p&gt;
+&lt;p&gt;This text:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;flowchart LR
+  photo[Product photo] --&amp;gt; image[Generate image]
+  image --&amp;gt; check{Same piece?}
+  check -- yes --&amp;gt; deliver[Deliver]
+  check -- no, first time --&amp;gt; image
+  check -- no, again --&amp;gt; refund[Refund]
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;p&gt;this will hopefully return some readable information&lt;/p&gt;
-&lt;h3&gt;references&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://stackoverflow.com/questions/38559755/how-to-get-current-available-gpus-in-tensorflow"&gt;StackOverflow&lt;/a&gt;&lt;/p&gt;</content><category term="Tips"/><category term="Tips"/><category term="Tensorflow"/></entry><entry><title>Issues with Minikube and Apparmor</title><link href="https://rohithreddy.github.io/2019/11/K8s.html" rel="alternate"/><published>2019-11-13T11:11:00+05:30</published><updated>2019-11-13T11:11:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2019-11-13:/2019/11/K8s.html</id><summary type="html">&lt;p&gt;Minikube refuses to start on gentoo with kvm2 driver&lt;/p&gt;</summary><content type="html">&lt;p&gt;I had problems getting minikube to run with kvm2 driver on a gentoo machine,with the error below&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;dnsmasq:&lt;span class="w"&gt; &lt;/span&gt;cannot&lt;span class="w"&gt; &lt;/span&gt;run&lt;span class="w"&gt; &lt;/span&gt;lease-init&lt;span class="w"&gt; &lt;/span&gt;script&lt;span class="w"&gt; &lt;/span&gt;/usr/libexec/libvirt_leaseshelper:&lt;span class="w"&gt; &lt;/span&gt;Permission&lt;span class="w"&gt; &lt;/span&gt;denied
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-
-&lt;p&gt;this error is caused by apparmor enforcing security profile from dnsmasq&lt;/p&gt;
-&lt;p&gt;and easier way to deal with this is to disable the apparmor profile related to dnsmasq &lt;/p&gt;
-&lt;p&gt;To view the status of apparmor profiles the command is &lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;aa-status
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-
-&lt;p&gt;To disable a particluar apparmor profile &lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;aa-complain&lt;span class="w"&gt; &lt;/span&gt;profile
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-
-&lt;p&gt;try &lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;minikue&lt;span class="w"&gt; &lt;/span&gt;delete
-minikube&lt;span class="w"&gt; &lt;/span&gt;start&lt;span class="w"&gt; &lt;/span&gt;--vm-driver&lt;span class="o"&gt;=&lt;/span&gt;kvm2
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-
-&lt;p&gt;Now minikube should be able to start with kvm2 driver if problem was due to the interaction of libvirtd, apparmor and dnsmasq&lt;/p&gt;</content><category term="Tips"/><category term="kubernetes"/><category term="apparmor"/></entry><entry><title>Shortcuts &amp;&amp; || Tips</title><link href="https://rohithreddy.github.io/2019/11/Shortcuts.html" rel="alternate"/><published>2019-11-11T11:11:00+05:30</published><updated>2019-11-11T11:11:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2019-11-11:/2019/11/Shortcuts.html</id><summary type="html">&lt;p&gt;Might help in reducing the manual labour&lt;/p&gt;</summary><content type="html">&lt;p&gt;Using a shortcut might help you avoiding those few extra clicks or chars of typing , might add up to hours or days  in long run  :P &lt;/p&gt;
-&lt;p&gt;Compilation of tips / shortcuts , that I have come to use&lt;/p&gt;
-&lt;h2&gt;&lt;span style="color:blue"&gt; *  &lt;/span&gt; - &lt;span style="color:orange"&gt;Search your Shell history easliy &lt;/span&gt;&lt;/h2&gt;
-&lt;p&gt;this works on gnome-terminal with zsh and bash not sure about other setup's&lt;/p&gt;
-&lt;p&gt;output the history by entering history command now type Ctlr + Shift + F to search &amp;amp; remember what was once executed&lt;/p&gt;</content><category term="Tips"/><category term="Shortcuts"/><category term="Tips"/><category term="Shell"/></entry><entry><title>Getting Nautilus to mount other system partitions in a enviroment like Xmonad</title><link href="https://rohithreddy.github.io/2019/08/Nautilus.html" rel="alternate"/><published>2019-08-08T00:58:00+05:30</published><updated>2019-08-08T00:58:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2019-08-08:/2019/08/Nautilus.html</id><summary type="html">&lt;p&gt;Might help if your are unable to mount other system partions from nautilus in a Window Manager like Xmonad or Awesome&lt;/p&gt;</summary><content type="html">&lt;p&gt;If you are unable to mount other disk partitions from nautilus running in a custom environment with different Window Managers like Xmonad or Awesome, you might have to install appropriate polkit agent available with package manager and autostart the polkit agent by adding it to startup scripts the path would probably look something like this /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1. &lt;/p&gt;
-&lt;p&gt;I use nautilus as file manager in a custom Xmonad environment which is dependent on gnome stuff so I installed polkit-gnome, for more information here's a link to arch wiki &lt;a href="https://wiki.archlinux.org/index.php/Polkit"&gt;Polkit Article&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Link to my &lt;a href="https://github.com/rohithreddy/xmonadconfig/"&gt;Xmonad configuration&lt;/a&gt; for interested folks, I have remixed lot of configs that I have found online &lt;/p&gt;</content><category term="Tips"/><category term="Nautilus"/><category term="Xmonad"/><category term="tilingwm"/></entry><entry><title>Check DNS records from shell</title><link href="https://rohithreddy.github.io/2018/11/bash.html" rel="alternate"/><published>2018-11-26T00:26:00+05:30</published><updated>2018-11-26T00:26:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2018-11-26:/2018/11/bash.html</id><summary type="html">&lt;p&gt;DNS records from nameservers!&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Domain_Name_System"&gt;DNS&lt;/a&gt; stands for Domain Name System, translates domain names and hostnames to a IP addresses. Dig program can be used to check if any changes made to dns settings have propagated &lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;table class="highlighttable"&gt;&lt;tr&gt;&lt;td class="linenos"&gt;&lt;div class="linenodiv"&gt;&lt;pre&gt;&lt;span class="normal"&gt;1&lt;/span&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;td class="code"&gt;&lt;div&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;dig&lt;span class="w"&gt;  &lt;/span&gt;ANY&lt;span class="w"&gt; &lt;/span&gt;+noall&lt;span class="w"&gt; &lt;/span&gt;+answer&lt;span class="w"&gt; &lt;/span&gt;domain_name
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</content><category term="Tips"/><category term="Bash"/><category term="oneliners"/></entry><entry><title>Markdown for Flowcharts and Diagrams</title><link href="https://rohithreddy.github.io/2018/11/markdown-for-flowcharts-and-diagrams.html" rel="alternate"/><published>2018-11-04T00:00:00+05:30</published><updated>2018-11-04T00:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2018-11-04:/2018/11/markdown-for-flowcharts-and-diagrams.html</id><summary type="html">&lt;p&gt;Ever wanted to simplify documentation and avoid heavy tools like Visio when explaining your code?&lt;/p&gt;</summary><content type="html">&lt;p&gt;Generation of diagrams and flowcharts from text in a similar manner as markdown.&lt;/p&gt;
-&lt;p&gt;Ever wanted to simplify documentation and avoid heavy tools like Visio when explaining your code?&lt;/p&gt;
-&lt;p&gt;This is why mermaid was born, a simple markdown-like script language for generating charts from text via javascript.&lt;/p&gt;
-&lt;p&gt;For more look at &lt;a href="https://github.com/knsv/mermaid"&gt;Mermaid github page&lt;/a&gt; and &lt;a href="https://mermaidjs.github.io/"&gt;Mermaid Docs&lt;/a&gt;&lt;/p&gt;</content><category term="tools"/><category term="tools"/></entry><entry><title>shell "FOR" loop with params from a file</title><link href="https://rohithreddy.github.io/2018/08/bash%20tricks.html" rel="alternate"/><published>2018-08-25T10:20:00+05:30</published><updated>2018-08-25T10:20:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2018-08-25:/2018/08/bash tricks.html</id><summary type="html">&lt;p&gt;shell is cool!&lt;/p&gt;</summary><content type="html">&lt;p&gt;Run a bash command with every line of a text file as a parameter&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;$&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;while&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;read&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;in&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;do&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;command_to_execute&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;&lt;/span&gt;&lt;span class="nv"&gt;$in&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;done&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&amp;lt;&lt;span class="w"&gt; &lt;/span&gt;file_name
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="Tips"/><category term="Bash"/><category term="oneliners"/></entry><entry><title>Arbitarage Opportunities</title><link href="https://rohithreddy.github.io/2018/07/arbitarage-opportunities.html" rel="alternate"/><published>2018-07-18T10:20:00+05:30</published><updated>2018-07-18T10:20:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2018-07-18:/2018/07/arbitarage-opportunities.html</id><summary type="html">&lt;p&gt;Using API's from cex.io and indian exchnages&lt;/p&gt;</summary><content type="html">&lt;style type="text/css"&gt;pre { line-height: 125%; }
-td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
-span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
-td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
-span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
-.highlight .hll { background-color: #ffffcc }
-.highlight { background: #f8f8f8; }
-.highlight .c { color: #3D7B7B; font-style: italic } /* Comment */
-.highlight .err { border: 1px solid #F00 } /* Error */
-.highlight .k { color: #008000; font-weight: bold } /* Keyword */
-.highlight .o { color: #666 } /* Operator */
-.highlight .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
-.highlight .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
-.highlight .cp { color: #9C6500 } /* Comment.Preproc */
-.highlight .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
-.highlight .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
-.highlight .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
-.highlight .gd { color: #A00000 } /* Generic.Deleted */
-.highlight .ge { font-style: italic } /* Generic.Emph */
-.highlight .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
-.highlight .gr { color: #E40000 } /* Generic.Error */
-.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
-.highlight .gi { color: #008400 } /* Generic.Inserted */
-.highlight .go { color: #717171 } /* Generic.Output */
-.highlight .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
-.highlight .gs { font-weight: bold } /* Generic.Strong */
-.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
-.highlight .gt { color: #04D } /* Generic.Traceback */
-.highlight .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
-.highlight .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
-.highlight .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
-.highlight .kp { color: #008000 } /* Keyword.Pseudo */
-.highlight .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
-.highlight .kt { color: #B00040 } /* Keyword.Type */
-.highlight .m { color: #666 } /* Literal.Number */
-.highlight .s { color: #BA2121 } /* Literal.String */
-.highlight .na { color: #687822 } /* Name.Attribute */
-.highlight .nb { color: #008000 } /* Name.Builtin */
-.highlight .nc { color: #00F; font-weight: bold } /* Name.Class */
-.highlight .no { color: #800 } /* Name.Constant */
-.highlight .nd { color: #A2F } /* Name.Decorator */
-.highlight .ni { color: #717171; font-weight: bold } /* Name.Entity */
-.highlight .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
-.highlight .nf { color: #00F } /* Name.Function */
-.highlight .nl { color: #767600 } /* Name.Label */
-.highlight .nn { color: #00F; font-weight: bold } /* Name.Namespace */
-.highlight .nt { color: #008000; font-weight: bold } /* Name.Tag */
-.highlight .nv { color: #19177C } /* Name.Variable */
-.highlight .ow { color: #A2F; font-weight: bold } /* Operator.Word */
-.highlight .w { color: #BBB } /* Text.Whitespace */
-.highlight .mb { color: #666 } /* Literal.Number.Bin */
-.highlight .mf { color: #666 } /* Literal.Number.Float */
-.highlight .mh { color: #666 } /* Literal.Number.Hex */
-.highlight .mi { color: #666 } /* Literal.Number.Integer */
-.highlight .mo { color: #666 } /* Literal.Number.Oct */
-.highlight .sa { color: #BA2121 } /* Literal.String.Affix */
-.highlight .sb { color: #BA2121 } /* Literal.String.Backtick */
-.highlight .sc { color: #BA2121 } /* Literal.String.Char */
-.highlight .dl { color: #BA2121 } /* Literal.String.Delimiter */
-.highlight .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
-.highlight .s2 { color: #BA2121 } /* Literal.String.Double */
-.highlight .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
-.highlight .sh { color: #BA2121 } /* Literal.String.Heredoc */
-.highlight .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
-.highlight .sx { color: #008000 } /* Literal.String.Other */
-.highlight .sr { color: #A45A77 } /* Literal.String.Regex */
-.highlight .s1 { color: #BA2121 } /* Literal.String.Single */
-.highlight .ss { color: #19177C } /* Literal.String.Symbol */
-.highlight .bp { color: #008000 } /* Name.Builtin.Pseudo */
-.highlight .fm { color: #00F } /* Name.Function.Magic */
-.highlight .vc { color: #19177C } /* Name.Variable.Class */
-.highlight .vg { color: #19177C } /* Name.Variable.Global */
-.highlight .vi { color: #19177C } /* Name.Variable.Instance */
-.highlight .vm { color: #19177C } /* Name.Variable.Magic */
-.highlight .il { color: #666 } /* Literal.Number.Integer.Long */&lt;/style&gt;&lt;div class="cell border-box-sizing code_cell rendered"&gt;
+&lt;p&gt;becomes boxes and arrows. Because it's text, a changed arrow shows up in a code review like any other
+change, and a coding agent can read it and keep it up to date.&lt;/p&gt;
+&lt;p&gt;It gets clumsy beyond about fifteen boxes. By then the diagram is usually telling you to split it.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;First written in November 2018, updated in December 2026.&lt;/em&gt;&lt;/p&gt;</content><category term="Notes"/></entry><entry><title>Bitcoin at two prices</title><link href="https://rohithreddy.github.io/2018/07/arbitarage-opportunities.html" rel="alternate"/><published>2018-07-18T10:20:00+05:30</published><updated>2018-07-18T10:20:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2018-07-18:/2018/07/arbitarage-opportunities.html</id><summary type="html">&lt;p&gt;A 2018 notebook that fetches the price of bitcoin from two exchanges, cex.io and Coinome in India, to compare them.&lt;/p&gt;</summary><content type="html">&lt;div class="cell border-box-sizing code_cell rendered"&gt;
 &lt;div class="input"&gt;
 &lt;div class="prompt input_prompt"&gt;In [1]:&lt;/div&gt;
 &lt;div class="inner_cell"&gt;
@@ -884,22 +1075,4 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
     (document.body || document.getElementsByTagName('head')[0]).appendChild(mathjaxscript);
 }
 &lt;/script&gt;
-</content><category term="Crypto"/><category term="Crypto"/><category term="APIs"/></entry><entry><title>Control Screen Brightness from shell</title><link href="https://rohithreddy.github.io/2018/07/control-screen-brightness-from-shell.html" rel="alternate"/><published>2018-07-17T00:00:00+05:30</published><updated>2018-07-17T00:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2018-07-17:/2018/07/control-screen-brightness-from-shell.html</id><summary type="html">&lt;p&gt;change screen brightness from cmdline&lt;/p&gt;</summary><content type="html">&lt;p&gt;If you are using Xmonad or other different desktop envioments and using gnome-settings-daemon&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="w"&gt;  &lt;/span&gt;$&lt;span class="w"&gt; &lt;/span&gt;sudo&lt;span class="w"&gt; &lt;/span&gt;/usr/lib/gnome-settings-daemon/gsd-backlight-helper&lt;span class="w"&gt; &lt;/span&gt;--set-brightness&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;(&lt;/span&gt;&lt;span class="m"&gt;0&lt;/span&gt;-1000&lt;span class="w"&gt; &lt;/span&gt;range&lt;span class="o"&gt;)&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="Tips"/><category term="Bash"/><category term="oneliners"/></entry><entry><title>Parkinson's Law</title><link href="https://rohithreddy.github.io/2018/06/Interesing%20Adage..html" rel="alternate"/><published>2018-06-30T00:00:00+05:30</published><updated>2018-06-30T00:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2018-06-30:/2018/06/Interesing Adage..html</id><summary type="html">&lt;p&gt;blah!&lt;/p&gt;</summary><content type="html">&lt;p&gt;Work expands or contracts so as to fill the time available for its completion.
-It is sometimes applied to the growth of bureaucracy in an organization. Looks like this is valid for coding or other work&lt;/p&gt;
-&lt;p&gt;For more look at &lt;a href="https://en.wikipedia.org/wiki/Parkinson%27s_law"&gt;Parkinson's law&lt;/a&gt;&lt;/p&gt;</content><category term="Misc"/><category term="Philosophy"/></entry><entry><title>Python one liners to start a webserver</title><link href="https://rohithreddy.github.io/2018/06/python-one-liners-to-start-a-webserver.html" rel="alternate"/><published>2018-06-29T10:20:00+05:30</published><updated>2018-06-29T10:20:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2018-06-29:/2018/06/python-one-liners-to-start-a-webserver.html</id><summary type="html">&lt;p&gt;sharing files made easy with python&lt;/p&gt;</summary><content type="html">&lt;p&gt;Files can be easily shared among multiple devices over a local network by starting a http server using tools provided by python standard library, the module http.server on python3.X or SimpleHTTPServer on python2.X&lt;/p&gt;
-&lt;p&gt;Twisted is a better option for performance, you have to install dependencies from &lt;span style="color:blue"&gt;&lt;a href="https://twistedmatrix.com/trac/wiki"&gt;Twistd&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;Change working directory to required location&lt;/p&gt;
-&lt;p&gt;Type in the following in a Terminal&lt;/p&gt;
-&lt;p&gt;For Python 2.X&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;table class="highlighttable"&gt;&lt;tr&gt;&lt;td class="linenos"&gt;&lt;div class="linenodiv"&gt;&lt;pre&gt;&lt;span class="normal"&gt;1&lt;/span&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;td class="code"&gt;&lt;div&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;$&lt;span class="w"&gt; &lt;/span&gt;python&lt;span class="w"&gt; &lt;/span&gt;-m&lt;span class="w"&gt; &lt;/span&gt;SimpleHTTPServer&lt;span class="w"&gt; &lt;/span&gt;port_number&lt;span class="o"&gt;(&lt;/span&gt;optional&lt;span class="o"&gt;)&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-
-&lt;p&gt;using Python 3.X&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;table class="highlighttable"&gt;&lt;tr&gt;&lt;td class="linenos"&gt;&lt;div class="linenodiv"&gt;&lt;pre&gt;&lt;span class="normal"&gt;1&lt;/span&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;td class="code"&gt;&lt;div&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;$&lt;span class="w"&gt; &lt;/span&gt;python&lt;span class="w"&gt; &lt;/span&gt;-m&lt;span class="w"&gt; &lt;/span&gt;http.server&lt;span class="w"&gt; &lt;/span&gt;port_number&lt;span class="o"&gt;(&lt;/span&gt;optional&lt;span class="o"&gt;)&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-
-&lt;p&gt;using Twisted , twisted in both faster and can serve multiple files simultaneously&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;table class="highlighttable"&gt;&lt;tr&gt;&lt;td class="linenos"&gt;&lt;div class="linenodiv"&gt;&lt;pre&gt;&lt;span class="normal"&gt;1&lt;/span&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;td class="code"&gt;&lt;div&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;$&lt;span class="w"&gt; &lt;/span&gt;twistd&lt;span class="w"&gt; &lt;/span&gt;-n&lt;span class="w"&gt; &lt;/span&gt;web&lt;span class="w"&gt; &lt;/span&gt;--path&lt;span class="w"&gt; &lt;/span&gt;.
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</content><category term="Tips"/><category term="Tips"/><category term="Python"/><category term="oneliners"/></entry></feed>
+</content><category term="Notes"/></entry></feed>

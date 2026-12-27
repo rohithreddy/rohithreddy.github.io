@@ -1,0 +1,321 @@
+/* Vertex: paper, ink, and one accent for the lines. */
+
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#ffffff, #10151d);
+  --wash: light-dark(#f0f2f5, #1a212c);
+  --rule: light-dark(#d3d8e0, #333d4c);
+  --ink: light-dark(#141c2b, #e3e8f0);
+  --muted: light-dark(#525c6e, #a0abbd);
+  --accent: light-dark(#cf4a0a, #f2894a);       /* lines, underlines, dots */
+  --accent-text: light-dark(#c04307, #f2894a);  /* the same orange, dark enough for text */
+  --code-keyword: light-dark(#b03c05, #f2894a);
+  --code-string: light-dark(#1d6b45, #86cfa4);
+  --code-number: light-dark(#7a3d99, #cba6e8);
+  --code-name: light-dark(#1b4f9c, #8fb8f2);
+  --code-comment: light-dark(#5d6779, #93a0b4);
+
+  --sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Bricolage Grotesque", "Geist", system-ui, sans-serif;
+  --mono: "Geist Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --line-col: 44px;
+  --measure: 62ch;
+}
+
+/* The switch in the header sets data-theme. Without it, the reader's system decides. */
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  font-size: 106.25%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 940px;
+  padding: 0 20px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 500;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+h1, h2, .site-name, .post-title, .vertex text { font-family: var(--display); }
+h1 { font-size: 2.1rem; font-weight: 600; line-height: 1.08; letter-spacing: -0.025em; }
+p, ul, ol, dl { margin: 0; }
+
+a {
+  color: inherit;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover { color: var(--accent-text); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+main:focus { outline: none; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 20px; top: 8px; z-index: 1; padding: 6px 12px; background: var(--paper); }
+
+/* Lines */
+
+.line {
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  color: var(--accent);
+}
+
+.line-symbols { position: absolute; }
+.line-segment { width: 44px; height: 14px; }
+.line-rule { width: 288px; max-width: 100%; height: 18px; stroke-width: 1.6; }
+.head { fill: currentColor; stroke: none; }
+
+/* Header and footer */
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 2rem;
+  padding: 1rem 44px 1rem 0;
+}
+
+.site-header { position: relative; }
+.site-header a { text-decoration: none; }
+.site-name { color: var(--accent-text); font-size: 1.15rem; font-weight: 600; letter-spacing: -0.015em; padding: 0.25rem 0; }
+
+.site-header ul, .site-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.55rem;
+  padding: 0;
+  list-style: none;
+}
+
+.site-header li a { display: block; padding: 0.4rem 0; font-size: 0.9rem; }
+.site-header li a:hover,
+.site-header [aria-current] {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+
+.site-footer ul { column-gap: 1rem; }
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 2rem;
+  margin-top: 5rem;
+  padding: 1.25rem 0 2.5rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.theme-switch {
+  position: absolute;
+  top: 0.75rem;
+  right: -10px;
+  width: 40px;
+  height: 40px;
+  margin: 0;
+  padding: 10px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+.theme-switch:hover { color: var(--accent-text); }
+.theme-switch svg { display: block; width: 20px; height: 20px; }
+
+/* Home */
+
+.hero { display: grid; gap: 1.75rem; padding: 1.25rem 0 2.75rem; }
+.hero > * { min-width: 0; }
+.hero h1 { color: var(--accent-text); font-size: 2.7rem; }
+.intro { margin-top: 0.9rem; max-width: 34em; font-size: 1.1rem; line-height: 1.5; }
+
+.motto { margin: 1.5rem 0 0; padding-left: 1rem; border-left: 2px solid var(--accent); }
+.motto p { font-family: var(--display); font-size: 1.2rem; font-weight: 500; line-height: 1.35; letter-spacing: -0.01em; text-wrap: balance; }
+.motto .source { margin-top: 0.2rem; color: var(--muted); font-family: var(--sans); font-size: 0.9rem; font-weight: 400; letter-spacing: 0; }
+
+.vertex { width: 100%; max-width: 480px; height: auto; overflow: visible; stroke-width: 2; }
+.vertex text { fill: var(--ink); stroke: none; font-size: 20px; }
+.vertex a { text-decoration: none; }
+.vertex a:hover text { fill: var(--accent-text); text-decoration: underline; }
+.vertex a:focus-visible { outline: none; }
+.vertex .hit { fill: transparent; stroke: none; }
+.vertex a:focus-visible .hit { stroke: var(--accent); stroke-width: 2; }
+.vertex .dot { fill: currentColor; stroke: none; }
+
+.section-title { margin-bottom: 1.4rem; font-size: 1rem; font-weight: 400; color: var(--muted); }
+section + section { margin-top: 3.5rem; }
+
+/* Post lists */
+
+.posts { display: grid; gap: 1.9rem; padding: 0; list-style: none; }
+
+.posts:not(:has(.post-summary)) { gap: 1.1rem; }
+
+.post { display: grid; grid-template-columns: var(--line-col) minmax(0, 1fr); column-gap: 14px; }
+.post > * { grid-column: 2; }
+.post .line { grid-column: 1; grid-row: 1; margin-top: calc(0.66em * 1.35 - 11.5px); font-size: 1.35rem; }
+.post-title { font-size: 1.35rem; font-weight: 500; line-height: 1.3; letter-spacing: -0.012em; }
+.post-title a { text-decoration-color: transparent; }
+.post-title a:hover { text-decoration-color: var(--accent); }
+.post-date { color: var(--muted); font-size: 0.9rem; }
+.post-summary { margin-top: 0.3rem; max-width: var(--measure); line-height: 1.5; }
+
+.notebook dl { max-width: var(--measure); }
+.notebook dd { margin: 0 0 1rem; color: var(--muted); line-height: 1.5; }
+
+.index-list { padding: 0; list-style: none; columns: 14rem; }
+.count { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+
+.pagination { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 2.5rem; }
+.pagination span { color: var(--muted); }
+
+/* Posts and pages */
+
+.entry-header { padding: 1.25rem 0 2.25rem; }
+.entry-header h1 { max-width: 18em; }
+.entry-meta { margin-top: 0.6rem; color: var(--muted); }
+.entry-header .line { margin-top: 1.4rem; }
+.notice { max-width: var(--measure); margin-bottom: 2rem; padding: 0.7rem 0; border-block: 1px solid var(--rule); }
+
+.prose { max-width: var(--measure); }
+.prose > * + * { margin-top: 1.15em; }
+.prose h2 { margin-top: 2.2em; font-size: 1.5rem; font-weight: 600; letter-spacing: -0.015em; }
+.prose h3 { margin-top: 1.9em; font-size: 1.2rem; }
+.prose h4, .prose h5, .prose h6 { margin-top: 1.7em; font-size: 1rem; font-weight: 600; }
+.prose :is(h2, h3, h4) + * { margin-top: 0.6em; }
+.prose ul, .prose ol { padding-left: 1.4em; }
+.prose li + li { margin-top: 0.35em; }
+.prose li > :is(ul, ol) { margin-top: 0.35em; }
+.prose li::marker { color: var(--muted); }
+.prose dt { font-weight: 500; }
+.prose dd { margin: 0 0 0.6em 1.4em; }
+.prose hr { width: 88px; margin: 2.5em 0; border: 0; border-top: 1px solid var(--muted); }
+
+.prose blockquote { margin: 1.8em 0; padding-left: 1.1em; border-left: 1.5px solid var(--accent); }
+.prose blockquote p { font-size: 1.25rem; line-height: 1.45; }
+.prose blockquote p + p { margin-top: 0.6em; }
+.prose blockquote :is(.source, cite, footer), .quotations blockquote p:nth-of-type(even) { color: var(--muted); font-size: 0.95rem; font-style: normal; line-height: 1.5; }
+/* Markdown joins neighbouring quotations into one block, so on pages the
+   paragraphs alternate: quotation, source, quotation, source. In posts a
+   source line has to open with a dash. */
+.prose blockquote .source, .quotations blockquote p:nth-of-type(even) { margin-top: 0.35em; }
+.prose blockquote .source + p, .quotations blockquote p:nth-of-type(even) + p { margin-top: 1.6em; }
+
+.prose img, .prose video { display: block; max-width: 100%; height: auto; }
+.prose iframe { max-width: 100%; }
+.prose figure { margin: 1.8em 0; }
+.prose figcaption, .prose img + em {
+  display: block;
+  margin-top: 0.5em;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-style: normal;
+  line-height: 1.45;
+}
+
+/* Tables as papers set them: rules above, below, and under the head. */
+.table-scroll { overflow-x: auto; scrollbar-width: thin; }
+.prose table { min-width: 60%; border-collapse: collapse; border-block: 1.5px solid var(--ink); font-size: 0.92rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.prose th, .prose td { min-width: 6em; padding: 0.4em 1.4em 0.4em 0; text-align: left; vertical-align: top; overflow-wrap: normal; }
+.prose tr > :last-child { padding-right: 0; }
+.prose th { font-weight: 500; }
+.prose thead tr:last-child > * { border-bottom: 1px solid var(--ink); }
+
+.entry-tags { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
+
+.neighbours { display: grid; gap: 1.2rem 2rem; max-width: var(--measure); margin-top: 3.5rem; }
+.neighbours p { color: var(--muted); font-size: 0.9rem; }
+.neighbours a { color: var(--ink); font-size: 1.1rem; line-height: 1.4; }
+.neighbours a:hover { color: var(--accent-text); }
+
+/* Code */
+
+code, pre, kbd, samp { font-family: var(--mono); font-variant-ligatures: none; }
+:not(pre) > code, kbd, samp { font-size: 0.82em; padding: 0.1em 0.25em; background: var(--wash); overflow-wrap: anywhere; }
+pre {
+  margin: 0;
+  padding: 0.9rem 1.1rem;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  background: var(--wash);
+  font-size: 0.78rem;
+  line-height: 1.6;
+  tab-size: 4;
+}
+
+.highlight :is(.k, .kc, .kd, .kn, .kp, .kr, .kt, .ow, .nt, .gd) { color: var(--code-keyword); }
+.highlight :is(.s, .s1, .s2, .sa, .sb, .sc, .sd, .se, .sh, .si, .sx, .sr, .ss, .dl, .gi) { color: var(--code-string); }
+.highlight :is(.m, .mi, .mf, .mh, .mo, .mb, .il, .l, .ld, .no) { color: var(--code-number); }
+.highlight :is(.nf, .fm, .nc, .nb, .bp, .na, .nd, .ne, .nv, .vi, .vc, .vg, .vm, .gh, .gu) { color: var(--code-name); }
+.highlight :is(.c, .c1, .cm, .cp, .cpf, .cs, .ch, .go, .gp) { color: var(--code-comment); }
+.highlight :is(.gh, .gu, .gs) { font-weight: 600; }
+.highlight .ge { font-style: italic; }
+
+/* The old Jupyter notebook */
+.cell + .cell { margin-top: 1.2rem; }
+.prompt { margin-bottom: 0.2rem; color: var(--muted); font-family: var(--mono); font-size: 0.7rem; }
+.output_wrapper { margin-top: 0.5rem; }
+.output_area pre { max-height: 24rem; overflow-y: auto; }
+
+@media (min-width: 720px) {
+  html { font-size: 112.5%; }
+  body { padding: 0 32px; }
+  h1 { font-size: 2.7rem; }
+  .hero h1 { font-size: 3.1rem; }
+  .site-header { padding: 1.6rem 44px 1.6rem 0; }
+  .theme-switch { top: 1.45rem; }
+  .site-header ul { column-gap: 1.5rem; }
+  .site-header li a { font-size: 0.95rem; }
+  .entry-header { padding: 2rem 0 2.5rem; }
+  .post { grid-template-columns: var(--line-col) minmax(0, 1fr) auto; column-gap: 20px; }
+  .post-date { grid-column: 3; grid-row: 1; padding-top: 0.45rem; }
+  .post-summary { grid-column: 2; }
+  .neighbours { grid-template-columns: 1fr 1fr; }
+}
+
+/* Words on the left with the diagram under them, the lotus on the right. */
+@media (min-width: 720px) {
+  .hero { grid-template: auto 1fr / minmax(0, 1fr) minmax(0, 1.05fr); gap: 2rem 2.5rem; padding: 1.5rem 0 3.5rem; }
+  .hero-art { grid-area: 1 / 2 / span 2; }
+}
+
+/* Room for the lines to hang in the margin, so that all text shares one left edge. */
+@media (min-width: 1080px) {
+  .posts { margin-left: calc((var(--line-col) + 20px) * -1); }
+}
+
+/* Interactive sketches */
+
+.sketch { margin: 1.8rem 0 2.2rem; }
+.sketch canvas { border-radius: 4px; }
+.hero-art .sketch { margin: 0; }
+.hero-art p { margin-top: 0.9rem; max-width: 32em; color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+.hero-art .sketch-controls { margin-top: 0; }

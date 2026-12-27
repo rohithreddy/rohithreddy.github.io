@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Rohith Reddy - Playing</title><link href="https://rohithreddy.github.io/" rel="alternate"/><link href="https://rohithreddy.github.io/feeds/playing.atom.xml" rel="self"/><id>https://rohithreddy.github.io/</id><updated>2026-12-27T12:00:00+05:30</updated><subtitle>physicist who builds software</subtitle><entry><title>The universe rolls dice</title><link href="https://rohithreddy.github.io/2026/12/the-universe-rolls-dice.html" rel="alternate"/><published>2026-12-27T12:00:00+05:30</published><updated>2026-12-27T12:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/the-universe-rolls-dice.html</id><summary type="html">&lt;p&gt;A real quantum simulation you can poke. Send particles through two slits, one at a time, and watch a pattern that no single particle knows about.&lt;/p&gt;</summary><content type="html">&lt;p&gt;This is a wave of possibility heading for a wall with two gaps in it. It isn't a cartoon. Your browser is
+solving Schrödinger's equation right now, and the colours show the phase of the wave.&lt;/p&gt;
+&lt;div class="sketch" id="two-slits" data-height="420"&gt;&lt;/div&gt;
+
+&lt;p&gt;Press &lt;strong&gt;Send one&lt;/strong&gt; a few times. Each particle lands as a single dot, in a place nobody could have predicted.
+It looks like noise.&lt;/p&gt;
+&lt;p&gt;Now press &lt;strong&gt;Send 500&lt;/strong&gt;. Stripes.&lt;/p&gt;
+&lt;h2&gt;The strange part&lt;/h2&gt;
+&lt;p&gt;Every particle travels alone. None of them can bump into the others or know where the last one landed. The
+stripes still build up, dot by dot, as if each one had taken account of &lt;em&gt;both&lt;/em&gt; gaps.&lt;/p&gt;
+&lt;p&gt;Now close one slit and try again. The stripes vanish and you get one soft hump. Opening a second way through
+makes some places &lt;strong&gt;harder&lt;/strong&gt; to reach. No little ball behaves like that. Waves do.&lt;/p&gt;
+&lt;p&gt;So which is it, a wave or a dot? The best answer we have:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;While nobody and nothing records it, it moves like a wave.&lt;/li&gt;
+&lt;li&gt;When it's recorded, it's one dot, in one place.&lt;/li&gt;
+&lt;li&gt;The wave tells you the odds of each place. It doesn't tell you which one you'll get.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;That last line isn't a gap in our instruments, as far as anyone can tell. Most physicists think the dice are real. A few
+think there's something underneath that we can't see, and no experiment has settled it.&lt;/p&gt;
+&lt;h2&gt;About "looking"&lt;/h2&gt;
+&lt;p&gt;You'll often hear that a conscious person has to look. The physics doesn't ask for that. A detector in an
+empty room does the same job, and so does a stray molecule of air. "Measured" means that the world kept a
+record.&lt;/p&gt;
+&lt;p&gt;I find that stranger than the mystical version. The world is keeping notes on itself all the time.&lt;/p&gt;
+&lt;h2&gt;This has been done&lt;/h2&gt;
+&lt;p&gt;In 1989 a team at Hitachi led by Akira Tonomura did the equivalent with single electrons and filmed the dots piling up into
+stripes. In 2019 a group in Vienna showed the same wave behaviour with molecules of about 2,000 atoms.&lt;/p&gt;
+&lt;p&gt;Nobody has found the size where it stops.&lt;/p&gt;
+&lt;script src="https://rohithreddy.github.io/sketches/common.js"&gt;&lt;/script&gt;
+&lt;script src="https://rohithreddy.github.io/sketches/two-slits.js"&gt;&lt;/script&gt;</content><category term="Playing"/></entry><entry><title>One keyboard, three desktops</title><link href="https://rohithreddy.github.io/2026/12/one-keyboard-three-desktops.html" rel="alternate"/><published>2026-12-27T11:30:00+05:30</published><updated>2026-12-27T11:30:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/one-keyboard-three-desktops.html</id><summary type="html">&lt;p&gt;From Gentoo and Xmonad in 2018 to Hyprland and niri in 2026. The software keeps changing. My fingers refuse to.&lt;/p&gt;</summary><content type="html">&lt;p&gt;I have changed operating systems, desktops and window managers for eight years. The keyboard shortcuts have
+survived all of it.&lt;/p&gt;
+&lt;p&gt;It started with &lt;a href="https://xmonad.org/"&gt;Xmonad&lt;/a&gt;, a window manager that arranges windows for you so they never
+overlap. After a week your hands know it. After a year you can't use a normal computer without feeling that
+somebody has moved the furniture.&lt;/p&gt;
+&lt;h2&gt;Gentoo, until I ran out of patience&lt;/h2&gt;
+&lt;p&gt;I ran Gentoo as my main system for more than two years. You compile everything yourself and control all of it.
+You also wait for all of it, and I was spending my evenings tuning defaults that other systems get right on
+the first day.&lt;/p&gt;
+&lt;p&gt;In March 2020 I moved to &lt;a href="https://ubuntu-mate.org/"&gt;Ubuntu MATE&lt;/a&gt;. MATE is an old-fashioned desktop that gets
+along well with a separate window manager, so I kept Xmonad and gained a system that installs things in
+seconds.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Xmonad running inside the MATE desktop, 2020" src="https://rohithreddy.github.io/images/mate-xmonad.png"&gt;&lt;/p&gt;
+&lt;p&gt;Two things from those years still help people:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The file manager can't open other disks.&lt;/strong&gt; Outside a full desktop, nothing is there to ask for your
+  password. Install a polkit agent, such as &lt;code&gt;polkit-gnome&lt;/code&gt;, and start it when you log in.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The brightness keys do nothing.&lt;/strong&gt; &lt;code&gt;brightnessctl set 50%&lt;/code&gt; works anywhere, so bind that to the keys.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;2026: three desktops at once&lt;/h2&gt;
+&lt;p&gt;Linux is moving to a new display system, Wayland, and Xmonad belongs to the old one. The sensible thing was to
+pick a replacement. I now have three:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Desktop&lt;/th&gt;
+&lt;th&gt;Kind&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Xmonad on GNOME Flashback&lt;/td&gt;
+&lt;td&gt;the old faithful&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Hyprland&lt;/td&gt;
+&lt;td&gt;Wayland, with smooth animation&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;niri&lt;/td&gt;
+&lt;td&gt;Wayland, windows on an endless sideways strip&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;All three answer to the same keys. &lt;code&gt;Mod+1&lt;/code&gt; to &lt;code&gt;Mod+9&lt;/code&gt; go where they always went, and &lt;code&gt;Mod+Space&lt;/code&gt; changes the
+layout. On Hyprland that key walks through ten layouts. Three of them, Grid, Accordion and Circle, didn't
+exist there, so I wrote them, because Xmonad had them and my hands kept asking.&lt;/p&gt;
+&lt;h2&gt;Collected bruises&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Little app icons in the workspace bar&lt;/strong&gt; pushed it to about 70% of a processor and made typing lag. I now
+  have numbers. Numbers are fine.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Apps took a minute to open&lt;/strong&gt; on Hyprland. They were waiting politely for a GNOME service that was never
+  going to answer. Setting it to &lt;code&gt;none&lt;/code&gt; fixed it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The login screen and the desktop fought over the graphics card&lt;/strong&gt; and the desktop lost. The fix is a script
+  that waits.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Is any of this productive? A little. Mostly it's a small garden that I'm allowed to dig up whenever I like.&lt;/p&gt;</content><category term="Playing"/></entry><entry><title>My AI has my phone number</title><link href="https://rohithreddy.github.io/2026/12/ai-that-calls-me.html" rel="alternate"/><published>2026-12-27T11:00:00+05:30</published><updated>2026-12-27T11:00:00+05:30</updated><author><name>Rohith Reddy</name></author><id>tag:rohithreddy.github.io,2026-12-27:/2026/12/ai-that-calls-me.html</id><summary type="html">&lt;p&gt;I wanted to walk away from my desk while the agents worked. So now they ring me, and my watch buzzes.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Coding agents work for an hour and then stop to ask something like "Postgres or SQLite?" If you're at the
+desk, fine. If you've gone for a walk, everything waits for you to come back and say one word.&lt;/p&gt;
+&lt;p&gt;So one December night I taught them to call me.&lt;/p&gt;
+&lt;h2&gt;Version one: the laptop pretends to be a phone&lt;/h2&gt;
+&lt;p&gt;A smartwatch that takes calls is, to Bluetooth, just a small headset. The phone's side of that conversation
+is a list of old modem-style commands, the kind that start with &lt;code&gt;AT&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;So my laptop pretended to be the phone. It rang the watch with a caller name, read the question aloud, played
+a beep and recorded the answer. The speech was turned into text on the laptop itself. Say "two" and the agent
+gets option two. Reject the call and it means "not now".&lt;/p&gt;
+&lt;p&gt;It worked within about ten metres. That's not much of a walk.&lt;/p&gt;
+&lt;h2&gt;Version two: an actual call&lt;/h2&gt;
+&lt;p&gt;The next version lives on a small server and calls me over the internet. My phone rings, and the watch rings
+because it's paired with the phone. Nothing about the watch is special any more, which is how you know the
+design got better.&lt;/p&gt;
+&lt;p&gt;Most questions arrive as a message with buttons, because a phone call is a rude way to ask about a database.
+The call is for when I've gone quiet: more than three questions waiting and no sign of me for thirty minutes.
+It then walks me through them one at a time.&lt;/p&gt;
+&lt;h2&gt;Things I didn't plan for&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;It hung on.&lt;/strong&gt; I put the phone down and it rang me straight back. The program had one more sentence to say,
+  and saying it meant dialling again.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It believed anything.&lt;/strong&gt; It once heard "No, I mean Monday" and filed that as my decision. Now an unclear
+  answer isn't an answer, and it asks again.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It speaks Telugu.&lt;/strong&gt; People were talking in Tamil near me during a test. It marked that as unclear and asked
+  again, in Telugu. I said &lt;em&gt;aa okati&lt;/em&gt;, "that one", and it picked the first option. Correctly.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The third one made me laugh out loud, alone, on the phone with my own computer.&lt;/p&gt;
+&lt;p&gt;The rule I'd keep from all this: &lt;strong&gt;a machine that can interrupt you needs manners before it needs
+features.&lt;/strong&gt; Buttons first, a call only when it matters, and when you hang up it stays hung up.&lt;/p&gt;</content><category term="Playing"/></entry></feed>
